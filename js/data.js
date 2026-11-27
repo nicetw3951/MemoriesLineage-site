@@ -19,6 +19,12 @@ const DATA_SERVER_1 = [
   <button class="download-btn" onclick="open10clockevent()">※每日十點無限大賽※</button>
   <button class="download-btn" onclick="openClanComeIn()">※AT團申請※</button><BR><BR>
   
+      <span class="h2-blue">★★ 2026/11/27 更新內容 ★★</span><br>
+      <span class="data-block">學院戰場BUFF對怪物的附加生命百分比傷害調整(弱勢提升2倍/3倍)，小怪附加5%、小BOSS附加2%、暗黑刀神Jr與據點首領0.5%<BR>
+	  學院戰場BUFF新增提升法術傷害，對敵人手動施放魔法，在計算對方魔防時會降低5%(弱勢提升2倍/3倍)<BR>
+	  調整施法材料的重量，如魔法寶石等<BR>
+	  
+	  </span><BR>	
   	  <span class="h2-blue">★★ 2026/11/26 更新內容 ★★</span><br>
       <span class="data-block">重新調整衝裝機率並提升成功率，原20%~30% -> 36%<BR>
 	  </span><BR>	
