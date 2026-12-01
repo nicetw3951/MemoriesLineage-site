@@ -311,7 +311,7 @@ function openAcademyBattle() {
           <ul style="padding-left: 18px;">
             <li><span style="color:#0b4f8a; font-weight:bold;">禦守學院神聖 BUFF</span>：承受普攻單次傷害上限不超過自身最大 HP 10%（最低不低於 1,000）；受到普攻時有 15% 機率完全免傷並 100% 反彈該傷害；普攻命中失敗時有 25% 強制修正為命中。</li>
             <li><span style="color:#b30000; font-weight:bold;">破軍學院神聖 BUFF</span>：普攻每下附加 150 點真實傷害（三重矢每箭附加 50 點真實傷害）；命中失敗有 25% 強制修正為命中；攻擊帶有禦守 BUFF 之目標時，有 15% 機率無視其防護打出原始傷害。</li>
-            <li><b>怪物增傷效果</b>：兩種神聖 BUFF 攻擊小怪皆附加其最大 HP 10% 固定傷害，攻擊小 BOSS 附加最大 HP 5% 固定傷害。</li>
+            <li><b>怪物增傷效果(弱勢2倍/3倍)</b>：兩種神聖 BUFF 攻擊小怪皆附加其最大 HP 5% 固定傷害，攻擊小 BOSS 附加最大 HP 2% 固定傷害，攻擊暗黑刀神Jr與據點首領附加最大 HP 0.1% 傷害</li>
           </ul>
         </li>
         <li><b>逆轉弱勢增益（無需集結自動常駐）</b>：
