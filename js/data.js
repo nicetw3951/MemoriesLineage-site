@@ -20,7 +20,7 @@ const DATA_SERVER_1 = [
   <button class="download-btn" onclick="openClanComeIn()">※AT團申請※</button><BR><BR>
   
       <span class="h2-blue">★★ 2026/12/01 更新內容 ★★</span><br>
-      <span class="data-block">王族職業傷害調降30%->15%，精準目標活動內可對敵方使用<BR>
+      <span class="data-block">王族職業傷害調降30%->20%，精準目標活動內可對敵方使用<BR>
 	  精準目標為必中，標記的玩家與怪物受到傷害+10%，BOSS效果減半<BR>
 	  龍騎士弱點曝光機率調升30%->40%<BR>
 	  奪命之雷命中率等級大於對方70%->85%、等於60%->70%、小於40%->50%<BR>
