@@ -19,6 +19,9 @@ const DATA_SERVER_1 = [
   <button class="download-btn" onclick="open10clockevent()">※每日十點無限大賽※</button>
   <button class="download-btn" onclick="openClanComeIn()">※AT團申請※</button><BR><BR>
   
+      <span class="h2-blue">★★ 2026/12/04 更新內容 ★★</span><br>
+	  <span class="data-block">調整無限大戰當角色死亡躺在地上，無法獲得戰利品<BR>
+	  </span><BR>	
       <span class="h2-blue">★★ 2026/12/01 更新內容 ★★</span><br>
       <span class="data-block">王族職業傷害調降30%->20%，精準目標活動內可對敵方使用<BR>
 	  精準目標為必中，標記的玩家與怪物受到傷害+10%，BOSS效果減半<BR>
