@@ -1,0 +1,252 @@
+======================================================================
+新舊版核心開關差異對照：USE_CURVED_HIT_PVP / USE_CURVED_HIT_PVE / VERSION_J2
+整理日期：2026-12-05
+開關來源：ConfigOther.java (讀取自 config/other.properties)
+  - USE_CURVED_HIT_PVP  -> UseCurvedHitPvP  (預設 false)
+  - USE_CURVED_HIT_PVE  -> UseCurvedHitPvE  (預設 false)
+  - VERSION_J2          -> VERSION_J2 / Version_J2 (預設 false)
+======================================================================
+
+======================================================================
+一、USE_CURVED_HIT_PVP（PvP 命中、閃避、ER 與傷害流程）
+======================================================================
+
+1. 遠距屬性命中計算 — L1AttackPc.str_dex_Hit()
+   [舊版 false]
+   - 遠距武器（弓/鐵手甲，weaponType == 20 || 62）與近戰共用：
+     STRH(力量查表，預設15) + DEXH(敏捷查表，預設25)。
+   [新版 true]
+   - 遠距武器取消力量貢獻，純依敏捷查表並放大為 2 倍：DEXH(敏捷) * 2。
+
+2. DG 閃避判定 — L1AttackPc.calcPcHit()
+   [舊版 false]
+   - 直接取目標 _targetPc.get_dodge()，上限 9%。
+   [新版 true]
+   - 先扣除攻方降閃避：effectiveDodge = max(0, get_dodge() - get_dodge_down())，上限 9%。
+
+3. 攻方骰子 (attackerDice) — L1AttackPc.calcPcHit()
+   [舊版 false]
+   - 基礎骰後額外加上 L1AttackMode.attackerDice(_targetPc)。
+   [新版 true]
+   - 移除重複的 L1AttackMode.attackerDice(_targetPc) 加成。
+   - 新增等級差懲罰：若攻方等級低於守方，每差 1 級扣 5 點，最多扣 20 點
+     （levelHitPenalty = min(levelsBelowDefender * 5, 20)）。
+
+4. 守方防禦骰 (defenderDice) 與命中率曲線 — L1AttackPc.calcPcHit()
+   [舊版 false]
+   - 守方防禦：
+     * AC >= 0：10 - AC
+     * AC < 0 ：10 + rnd(|AC|) + 1（純隨機浮動大）
+   - 命中率：
+     * attackerDice > defenderDice：min(40 + rnd(diff), 98)
+     * 否則：max(30 - rnd(-diff), 15)
+   [新版 true]
+   - 守方防禦（緊縮浮動防禦）：
+     * AC >= 0：10 - rnd(AC + 1)
+     * AC < 0 ：10 + (|AC| * 2.00) + rnd(|AC| * 0.15 + 1)
+   - 命中率（Sigmoid 平滑曲線）：
+     * hitChance = round(15.0 + 83.0 / (1.0 + exp(-diff / 55.0)))
+     * 範圍限制：15% ~ 98%
+
+5. 弓箭遠程 ER 閃避與 ER 上限 — L1PcInstance.getEr() / L1AttackPc.calcPcHit()
+   [舊版 false]
+   - 敏捷加成：DEX < 107 為 (DEX - 8) / 3；DEX >= 107 為 33 - (DEX - 107) / 5
+   - ER 總上限：75
+   [新版 true]
+   - 敏捷加成：DEX < 108 為 (DEX - 8) / 10；DEX >= 108 固定 +10
+   - ER 總上限：50
+   （兩版皆於弓箭距離 >= 4 格時才進行 ER 閃避判定）
+
+6. 空手最低傷害與 PvP 傷害計算入口 — L1AttackPc.calcDamage()
+   [舊版 false]
+   - 呼叫 calcPcDamage()。
+   - 無武器（空手）時，即使未命中也會強制將傷害設為 1 並把 _isHit 改為 true。
+   [新版 true]
+   - 呼叫 calcPcDamage_New()（重構版 PvP 傷害流程：未命中/無效目標 Fast-Path、
+     共用職業/天賦上限 3.5x、防具減免上限 2.5x、龍騎吸血減傷後計算上限 2000、
+     移除重複 +10 武卷傷等）。
+   - 無武器（空手）時，僅在 _isHit == true 且傷害 < 1 時才保底為 1，不會把未命中強制改為命中。
+
+======================================================================
+二、USE_CURVED_HIT_PVE（PvE 命中與傷害流程）
+======================================================================
+
+1. 屬性命中計算 — L1AttackPc.str_dex_Hit()
+   [舊版 false]
+   - 近戰與遠距皆為：STRH(力量) + DEXH(敏捷)。
+   [新版 true]
+   - 遠距武器（20/62）：取消力量貢獻，改為 DEXH(敏捷) * 2。
+   - 近戰武器：分段屬性命中，力量與敏捷各自在前 150 點吃 1.2 倍命中，超過 150 點後的增量維持 1.0 倍（calcSegmentedHit）。
+
+2. 怪物防禦骰 (defenderDice) — L1AttackPc.calcNpcHit()
+   [舊版 false]
+   - defenderDice = 10 - (int)(npcAc * 1.5)
+   [新版 true]
+   - npcAc >= 0：10 - rnd(npcAc + 1)
+   - npcAc < 0 ：
+     * |AC| < 50（低防怪平滑放寬）：lowFactor = |AC| / 50.0，baseDef = 10 * lowFactor + |AC| * 1.50 * lowFactor
+     * |AC| >= 50：baseDef = 10 + |AC| * 1.50
+     * 加上浮動 randDef = rnd(|AC| * 0.15 + 1)
+   - 等級與 BOSS 防禦倍率（defenderDice > 0 時）：
+     * BOSS：99 級以上 2.50x；99 級以下 1.50x
+     * 非 BOSS 且等級 > 99：防禦提升 1.22x（壓抑前期玩家越級命中）
+
+3. PvE 命中率曲線與上限 — L1AttackPc.calcNpcHit()
+   [舊版 false]
+   - attackerDice > defenderDice：50 + rnd(diff)，上限 99%
+   - 否則：50 - rnd(-diff)，下限 20%
+   [新版 true]
+   - 非對稱 Sigmoid 曲線：
+     * diff >= 0 時：99 級以下 scale = 28.0；99 級以上 scale = 45.0
+     * diff < 0 時 ：統一 scale = 60.0
+     * hitRate = round(20.0 + 80.0 / (1.0 + exp(-diff / hitScale)))
+   - 命中上下限：
+     * 非高階怪 (<= 99 級) 且玩家等級 < 怪物等級：上限 85%
+     * 其餘（含 > 99 級怪物）：上限 99%，保底 20%
+
+4. 空手最低傷害與 PvE 傷害計算入口 — L1AttackPc.calcDamage()
+   [舊版 false]
+   - 呼叫 calcNpcDamage()。
+   - 空手未命中時會強制設為傷害 1 並改為命中。
+   [新版 true]
+   - 呼叫 calcNpcDamage_New()（重構版 PvE 傷害流程）。
+   - 空手僅在已命中且傷害 < 1 時保底為 1。
+
+======================================================================
+三、VERSION_J2（職業技能、治療、魔防公式、武技與首領傷害）
+======================================================================
+
+1. 首領對玩家的等級差傷害加成 — L1AttackNpc.calcPcDamage()
+   [舊版 false]
+   - 無等級差額外增傷。
+   [新版 true]
+   - 當 BOSS 普攻（getLeverage() == 10）且目標玩家等級高於 BossLvBase（預設 99）時：
+     * lvBonus = min((lvl - BossLvBase) * BossLvDmgRate, BossLvDmgMaxBonus)
+     * 預設每多 1 級 +10%（0.10），最高 +200%（2.00，即最多 3 倍傷害）。
+
+2. 騎士「衝擊之暈」支援單手劍 — SHOCK_STUN.java
+   [舊版 false]
+   - 僅雙手劍（weaponType == 3）可施放。
+   [新版 true]
+   - 開放單手劍（weaponType == 1）也可施放衝擊之暈。
+   - 單手劍暈眩秒數為原隨機秒數的 0.3 倍（四捨五入至小數點後 1 位，例如原本 3 秒 -> 0.9 秒；特效最小顯示 1 秒）。
+
+3. 技能倍率「學滿 vs 副職/非精通」差異化 — L1AttackPc.java
+   [舊版 false]
+   - 只要身上有該技能狀態就吃完整倍率：
+     * 烈焰之魂 (175)：完整吃 SOUL_OF_FLAME_ALLDAMAGE
+     * 雙重破壞 (105)：完整吃 DOUBLE_BREAK_DMG
+     * 屬性之火 (171)：完整吃 ELEMENTAL_FIRE
+     * 燃燒鬥志 (102)：完整吃 BURNING_DMG
+     * 衝擊士氣 (117)：僅王族本人（isCrown()）有機率 1.2 倍傷害
+   [新版 true]
+   - 烈焰之魂(175)、雙重破壞(105)、屬性之火(171)、燃燒鬥志(102)：
+     * 若未精通該技能（!pc.isSkillMastery(skillId)），增傷幅度減半：
+       rate = 1.0 + (rate - 1.0) / 2.0
+       （例如原本 1.5 倍(+50%)，未精通變成 1.25 倍(+25%)；原本 2.0 倍變成 1.5 倍）。
+   - 衝擊士氣 (117)：
+     * 改為檢查 isSkillMastery(117)（不再只看職業是否為王族，副職有精通也可觸發 1.2 倍）。
+
+4. 治療類法術職業係數隨智力成長 — L1MagicPc.calcMagicHealing()
+   [舊版 false]
+   - 依職業固定倍率：
+     * 法師 / 幻術師：1.0x
+     * 妖精 / 龍騎士：0.8x
+     * 黑妖 / 王族  ：0.5x
+     * 騎士         ：0.3x
+   [新版 true]
+   - 法師 / 幻術師維持 1.0x；其餘職業依智力（總 INT 35 -> 100 -> 150）兩段線性插值成長：
+     * INT <= 35 起始基底：妖精 80%、黑妖/王族/龍騎 60%、騎士 40%
+     * INT 35 ~ 100：恢復 70% 的職業折減幅度（例如騎士從 40% 升至 82%）
+     * INT 100 ~ 150：恢復剩餘 30% 的折減幅度
+     * INT >= 150：全職業皆達 100%（1.0x）
+
+5. 抗魔 (MR) 減傷公式改為「新版三區平滑公式」
+   影響位置：
+   - L1MagicPc.calcMrCoefficient()（玩家攻擊魔法）
+   - L1MagicNpc.calcMrDefense()（NPC 攻擊魔法）
+   - L1WeaponSkill.calcMrDefense()（舊版武器技能/奇古獸魔法判定）
+   - DmgAcMr.calcMrDefense() & calcMrDefense2()（新版武器技能魔防減免）
+
+   [舊版 false]
+   - 以原始 mr（未先扣除魔法命中）判斷區間：
+     * mr < 100 ：mrCoefficient = 1.0 - 0.01 * floor((mr - magicHit) / 2)
+     * mr >= 100：mrCoefficient = 0.6 - 0.01 * floor((mr - magicHit) / 10)
+     （註：else if (mr >= 200) 在 mr >= 100 之後實際不會進入；L1WeaponSkill/DmgAcMr 甚至無 0.1 下限保護）
+   [新版 true]
+   - 統一先扣魔法命中得到 effectiveMr = mr - magicHit（L1MagicNpc 為 mr），分四段平滑遞減，最低保底 0.10（最多減傷 90%）：
+     * effectiveMr < 100      ：1.00 - 0.01 * floor(effectiveMr / 2)
+     * 100 <= effectiveMr <= 250：0.50 -> 0.25 線性遞減
+     * 250 < effectiveMr <= 500 ：0.25 -> 0.10 線性遞減
+     * effectiveMr > 500      ：固定 0.10
+
+6. 武器技能計算移除舊版重複減半機制 — L1WeaponSkillType.calc_dmg()
+   [舊版 false]
+   - 在 DmgAcMr 減傷前，若目標有聖結界 (68) 會先除 2。
+   - 在屬性抗性減傷後，會依目標 MR（50~250+）再觸發「5% ~ 80% 機率性傷害二度減半」。
+   [新版 true]
+   - 移除上述「聖結界前段除 2」與「MR 機率性二度減半」，統一交由正常魔防平滑公式與後續減傷流程處理。
+
+======================================================================
+四、副職業技能樹、共用被動與「未習得技能減半」機制
+======================================================================
+
+1. 未習得技能（例如透過魔法卷軸 MagicReel_Buff、道具或他人施放取得狀態）效果限制
+   （開關：ConfigOther.VERSION_J2 == true，檢查條件：pc.isSkillMastery(skillId)）
+
+   - 設計原則：
+     * 只要「本職已習得」或「透過副職業大點習得（SubClassSkillTable 會寫入
+       setSkillMastery(actual_skill_id)）」，即視為已習得（isSkillMastery == true），
+       可發揮 100% 完整技能倍率。
+     * 若「未習得該技能」（僅靠魔法卷軸 / 道具 / 外力獲得 Buff 狀態），增傷幅度減半，
+       公式：rate = 1.0 + (原倍率 - 1.0) / 2.0。
+
+   - 具體影響的技能清單（L1AttackPc.java）：
+     (1) 烈焰之魂 (175) — 妖精 / 副職大點 5308
+         * 已習得：完整吃 SOUL_OF_FLAME_ALLDAMAGE（預設 1.0）
+         * 未習得：僅吃一半增幅（例如若設定 1.5 倍(+50%)，未習得僅剩 1.25 倍(+25%)）
+     (2) 雙重破壞 (105) — 黑妖 / 副職大點 5516
+         * 已習得：完整吃 DOUBLE_BREAK_DMG（新版預設 2.0，即 +100%）
+         * 未習得：增幅減半（例如 2.0 倍降為 1.5 倍，即 +50%）
+     (3) 屬性之火 (171) — 妖精 / 副職大點 5316
+         * 已習得：完整吃 ELEMENTAL_FIRE（新版預設 1.5，即 +50%，觸發率 33%）
+         * 未習得：增幅減半（1.5 倍降為 1.25 倍，即 +25%）
+     (4) 燃燒鬥志 (102) — 黑妖 / 副職大點 5504
+         * 已習得：完整吃 BURNING_DMG（新版預設 1.5，即 +50%，觸發率 15%）
+         * 未習得：增幅減半（1.5 倍降為 1.25 倍，即 +25%）
+     (5) 衝擊士氣 (117) — 王族 / 副職大點 5108（12% 機率 1.2 倍傷害）
+         * 已習得（含副職習得）：可觸發 1.2 倍傷害
+         * 未習得（如僅吃卷軸/隊友光環）：不會觸發 1.2 倍增傷
+
+2. 副職業系統限制與技能樹結構（SubClassSet.java / subclass_skill_tree.sql）
+   - 學習上限（預設值，依 server_event）：
+     * 覺醒點上限：最多 3 個（MAX_AWAKENING = 3）
+     * 單一職業大點上限：最多 2 個（MAX_MAJOR = 2）
+   - 技能樹規模：7 職業 × 21 節點 = 147 節點（每職業 1 個覺醒點 + 5 條分支，每條 3 階小點 + 1 個大點）。
+   - 消耗規則：主要消耗 94007 與 94006（每已學同階節點，94006 需求數量 × 3）；大點技能需額外消耗對應技能書。
+
+3. 主職一轉與副職大點「七大共用被動」(L1ClassPassive.java)
+   - 觸發條件：SubClassSet.START == true 且滿足下列任一條件即生效：
+     (A) 主職為該職業且已達一轉以上（getMeteLevel() >= 1）
+     (B) 副職業已習得該被動大點節點（quest step == 1）
+
+   - 七大被動效果一覽：
+     * 王族【統御三軍】(5104)：組隊分享經驗額外 +25%（CalcExp.java）
+     * 騎士【盾甲專精】(5208)：裝備盾牌時受到物理/魔法傷害降為 90%（-10%）；
+                               裝備臂甲時造成物理/魔法傷害升為 105%（+5%）（L1ClassPassive.adjustShieldMasteryDamage）
+     * 妖精【大自然的餽贈】(5312)：受到治癒類技能補血量 +10%（L1SkillUse.java）
+     * 法師【法術奧義】(5412)：魔法攻擊 10% 機率觸發爆擊（L1MagicPc.java）
+     * 黑妖【移行幻影】(5512)：10% 機率完全迴避物理攻擊（L1AttackPc / L1AttackNpc）
+     * 龍騎士【龍族血脈】(5604)：最大血量 +500（即時同步至面板，重登/開關時刷新）
+     * 幻術師【幻術的意念】(5708)：10% 機率無視目標魔防（魔防穿透）（L1MagicPc / L1WeaponSkill）
+
+   - 各職業副職其餘大點可跨職習得技能（寫入 SkillMastery，可享 100% 完整倍率）：
+     * 王族：衝擊士氣(117)、激勵士氣(114)、精準目標(113)、鋼鐵士氣(115)
+     * 騎士：衝擊之暈(87)、反擊屏障(91)、增幅防禦(88)、堅固防護(90)
+     * 妖精：三重矢(132)、烈焰之魂(175)、屬性之火(171)、生命的祝福(164)
+     * 法師：流星雨(74)、聖結界(68)、究極光裂術(77)、全部治癒術(57)
+     * 黑妖：燃燒鬥志(102)、破壞盔甲(112)、雙重破壞(105)、暗影閃避(106)
+     * 龍騎士：龍之護鎧(181)、屠宰者(187)、奪命之雷(192)、覺醒：安塔瑞斯(185)
+     * 幻術師：骷髏破壞(208)、幻覺：化身(219)、鏡像(201)、耐力(211)
+
+======================================================================

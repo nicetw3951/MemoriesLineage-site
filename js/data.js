@@ -2,12 +2,26 @@ const List = [
   "更新內容", "遊戲設定", "特色介紹", "職業介紹", "地圖介紹",
   "武器介紹", "防具介紹", "飾品介紹", "道具介紹", "變身卡介紹",
   "娃娃介紹", "下載專區", "贊助相關", "推廣相關", "遊戲內容Q&A",
-	  "疑難雜症", "待更新", "待更新", "待更新", "__SERVER_TOGGLE__"
+  "疑難雜症", "待更新", "待更新", "待更新", "__SERVER_TOGGLE__"
 ];
+
+const LIST_SERVER_2 = [
+  ...List.slice(0, 4),
+  "副職業系統",
+  ...List.slice(4, 16),
+  "待更新", "待更新", "__SERVER_TOGGLE__"
+];
+
+const LIST_BY_SERVER = {
+  1: List,
+  2: LIST_SERVER_2
+};
 
 const DATA_SERVER_1 = [
   // 0: 更新內容
   `
+  <button class="download-btn-orange" onclick="window.open('diff_s1s2.html', '_blank')">舊服與新服差異</button><br>
+  <span class="h2-blue">12/12 17:00 新服開幕，舊服仍會繼續運作</span><br><br>
   <span class="h2-green"></span>
   <span class="h2-red">《 公告 》點擊查看</span><br>
   <button class="download-btn" onclick="openBountySheriffDesc()">※江湖懸賞活動※</button>
@@ -18,7 +32,17 @@ const DATA_SERVER_1 = [
   <button class="download-btn" onclick="open9clock40event()">※每日九點四十分寶藏地宮※</button>
   <button class="download-btn" onclick="open10clockevent()">※每日十點無限大賽※</button>
   <button class="download-btn" onclick="openClanComeIn()">※AT團申請※</button><BR><BR>
-  
+
+  <span class="h2-red">《 歡慶周年活動 》</span><br>
+  <span class="data-block">週年慶活動持續兩周12/06~12/20，活動期間贊助加倍元寶1:100<BR>
+  12/20重啟後將回收歡樂谷卷軸與週年印記<BR>
+  新增新手歡樂谷、歡樂谷兩個地圖，強度有所差別，獲取物品也不同<BR>
+  新手歡樂谷獲取新手週年印記，歡樂谷獲取週年印記，可與對應的NPC兌換物品<BR>
+  歡樂谷卷軸可於元寶/懷舊幣商人購買，攜帶卷軸在歡樂谷擊殺怪物會轉成週年印記<BR>
+  新手活動的道具，部分有綁定的設定，請務必注意<BR>
+  歡樂谷每日擊殺500隻，每擊殺200隻出現BOSS(主動)，新手歡樂谷沒有BOSS<BR>
+  擊殺數量與新手歡樂谷共用數量，由傳送師傳送，請小心選擇傳送地點<BR>
+  </span><BR>
       <span class="h2-blue">★★ 2026/12/04 更新內容 ★★</span><br>
 	  <span class="data-block">調整無限大戰當角色死亡躺在地上，無法獲得戰利品<BR>
 	  </span><BR>	
@@ -1022,7 +1046,10 @@ const DATA_SERVER_1 = [
   <span class="h2-red">裝備祝福系統</span><br>
   <span class="data-block">可將裝備祝福，額外提升能力。</span><BR>
   <span class="h2-red">符石系統</span><br>
-  <span class="data-block">符石以龍之血液補充能量，裝備即可提升能力。</span><BR>`,
+  <span class="data-block">符石以龍之血液補充能量，裝備即可提升能力。</span><BR>
+  <span class="h2-red">賽狗系統</span><br>
+  <span class="data-block">下注不只賭金翻倍，還可獲取紅利，紅利可購買商品。</span><BR>
+  `,
 
   // 3: 職業介紹
   `<span style="color:red; font-size:1.3rem; font-weight:bold;">◎王族簡介◎</span><br>
@@ -1151,10 +1178,12 @@ const DATA_SERVER_1 = [
   <span class="data-block">由傳送師進入，限定擊殺1000隻後將會傳出無法再進入，可蒐集紋樣相關材料</span><br>
   <br><span class="h2-red">屍魂塔單人副本(10間副本房，超過人數需等待)</span><br>
   <span class="data-block">每周結算排名可領取獎賞，可賺取屍魂幣與地圖內商人購買物品</span><br>
+  <br><span class="h2-red">單人BOSS挑戰(5間房間，超過人數需等待)</span><br>
+  <span class="data-block">每周結算排名可領取獎賞，可賺取極限幣與入場NPC購買物品</span><br>
   <br><span class="h2-red">學院戰場</span><br>
-  <span class="data-block">每日21:15投票決定活動模式，21:20-21:40由傳送師進入，賺取學院積分</span><br>
+  <span class="data-block">每日21:15投票決定活動模式，21:20-21:40由傳送師進入，賺取學院積分與學院幣，可與學院管理員購買物品</span><br>
   <br><span class="h2-red">大逃殺活動地圖</span><br>
-  <span class="data-block">每日21:00於傳送師或大逃殺報名NPC進場，賺取生存活動券，區分兩種模式：<BR>
+  <span class="data-block">每日21:00於傳送師或大逃殺報名NPC進場，賺取生存活動券，可與NPC兌換物品，區分兩種模式：<BR>
   1.分組廝殺模式：玩家隨機分隊廝殺<br>
   2.BOSS生存模式：躲過BOSS的追殺，存活到最後</span><br>`,
 
@@ -1482,20 +1511,17 @@ const DATA_SERVER_1 = [
 
   // 15: 疑難雜症
   "疑難雜症",
+  // 16~18: 待更新
   "待更新", "待更新", "待更新"
 ];
 
-// 二服資料（預設複製一服內容，後續可針對個別索引覆寫，例如：DATA_SERVER_2[1] = `...`;）
-const DATA_SERVER_2 = [...DATA_SERVER_1];
-
-// 二服「更新內容」(索引 0)
-DATA_SERVER_2[0] = `
-  <span class="h2-blue">★★ 二服更新內容 ★★</span><br>
-  <span class="data-block">建置中</span>
-`;
-
-// 清空二服「武器介紹」(索引 5) 並改為資料庫武器展示樣本
-DATA_SERVER_2[5] = "__WEAPON_SHOWCASE_S2__";
+// 二服資料（預設複製一服內容，並於索引 4 插入副職業系統，其餘索引順延；二服專屬覆寫請見 js/data2.js）
+const DATA_SERVER_2 = [
+  ...DATA_SERVER_1.slice(0, 4),
+  "__SUBCLASS_SYSTEM__",
+  ...DATA_SERVER_1.slice(4, 16),
+  "待更新", "待更新"
+];
 
 const DATA_BY_SERVER = {
   1: DATA_SERVER_1,
@@ -1505,15 +1531,17 @@ const DATA_BY_SERVER = {
 // ================= 頁面初始化與導航互動 =================
 window.addEventListener("DOMContentLoaded", () => {
   const headerNav = document.getElementById("headerNav");
-  List.forEach((name, i) => {
+  const activeList = LIST_BY_SERVER[currentServer] || List;
+  activeList.forEach((name, i) => {
     const btn = document.createElement("button");
     if (name === "__SERVER_TOGGLE__") {
       btn.id = "serverToggleBtn";
       btn.className = "server-toggle-btn";
-      btn.innerText = "🔄 目前：一服";
-      btn.title = "點擊切換一服 / 二服資訊";
+      btn.innerText = "🔥 切換至新服";
+      btn.title = "目前：舊服（點擊切換至新服）";
       btn.onclick = () => toggleServer();
     } else {
+      btn.dataset.index = i;
       btn.innerText = name;
       btn.onclick = () => showData(i, btn);
     }

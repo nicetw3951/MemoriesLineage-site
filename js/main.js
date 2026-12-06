@@ -7,17 +7,34 @@ let currentTabIndex = null;
 let currentTabBtn = null;
 
 function toggleServer() {
+  const prevList = (typeof LIST_BY_SERVER !== "undefined" && LIST_BY_SERVER[currentServer]) || List;
+  const prevTitle = currentTabIndex !== null ? prevList[currentTabIndex] : null;
+
   currentServer = currentServer === 1 ? 2 : 1;
   const isServer2 = currentServer === 2;
   document.body.classList.toggle("server-2", isServer2);
 
   const toggleBtn = document.getElementById("serverToggleBtn");
   if (toggleBtn) {
-    toggleBtn.innerText = isServer2 ? "🔥 目前：二服" : "🔄 目前：一服";
+    toggleBtn.innerText = isServer2 ? "🔄 切換至舊服" : "🔥 切換至新服";
+    toggleBtn.title = isServer2 ? "目前：新服（點擊切換至舊服）" : "目前：舊服（點擊切換至新服）";
   }
 
+  const activeList = (typeof LIST_BY_SERVER !== "undefined" && LIST_BY_SERVER[currentServer]) || List;
+  document.querySelectorAll("#headerNav button[data-index]").forEach(btn => {
+    const idx = Number(btn.dataset.index);
+    if (activeList[idx] !== undefined) {
+      btn.innerText = activeList[idx];
+    }
+  });
+
   if (currentTabIndex !== null) {
-    showData(currentTabIndex, currentTabBtn);
+    let targetIndex = prevTitle ? activeList.indexOf(prevTitle) : currentTabIndex;
+    if (targetIndex === -1 || activeList[targetIndex] === "待更新") {
+      targetIndex = 0;
+    }
+    const targetBtn = document.querySelector(`#headerNav button[data-index="${targetIndex}"]`);
+    showData(targetIndex, targetBtn);
   }
 }
 
@@ -34,7 +51,8 @@ function escapeHtml(str) {
 
 
 function showData(index, btnElem) {
-  const title = List[index];
+  const activeList = (typeof LIST_BY_SERVER !== "undefined" && LIST_BY_SERVER[currentServer]) || List;
+  const title = activeList[index];
   const serverData = DATA_BY_SERVER[currentServer] || DATA_SERVER_1;
   const text = serverData[index];
   const content = document.getElementById('content');
@@ -61,8 +79,8 @@ function showData(index, btnElem) {
   }
 
   const serverBadge = currentServer === 2
-    ? `<span class="server-badge is-server-2">二服</span> `
-    : "";
+    ? `<span class="server-badge is-server-2">新服</span> `
+    : `<span class="server-badge">舊服</span> `;
 
   if (text === "__ONLINE_COMMENT__") {
     content.innerHTML = `
@@ -90,6 +108,11 @@ function showData(index, btnElem) {
 
   if (text === "__WEAPON_SHOWCASE_S2__") {
     renderWeaponShowcaseS2(content, serverBadge, title);
+    return;
+  }
+
+  if (text === "__SUBCLASS_SYSTEM__") {
+    renderSubClassSystem(content, serverBadge, title);
     return;
   }
 
@@ -311,6 +334,175 @@ function filterWeaponsS2() {
       </div>
     `;
   }).join("");
+}
+
+let currentSubClassId = 1;
+
+function renderSubClassSystem(content, serverBadge, title) {
+  currentSubClassId = 1;
+  const rules = typeof SUBCLASS_RULES !== "undefined" ? SUBCLASS_RULES : null;
+  const classes = typeof SUBCLASS_CLASSES !== "undefined" ? SUBCLASS_CLASSES : [];
+
+  const rulesHtml = rules ? `
+    <div class="subclass-rules-section">
+      <div class="subclass-section-title">【一、副職業系統基本規則】</div>
+      <div class="subclass-rules-grid">
+        <div class="subclass-rule-card">
+          <h4>1. 學習上限（預設值，依 server_event 設定）</h4>
+          <ul>${rules.limits.map(item => `<li>${escapeHtml(item)}</li>`).join("")}</ul>
+        </div>
+        <div class="subclass-rule-card">
+          <h4>2. 節點結構</h4>
+          <ul>${rules.structure.map(item => `<li>${escapeHtml(item)}</li>`).join("")}</ul>
+        </div>
+        <div class="subclass-rule-card">
+          <h4>3. 消耗材料規則</h4>
+          <table class="subclass-cost-table">
+            <tbody>
+              ${rules.materials.map(m => `<tr><th>${escapeHtml(m.tier)}</th><td>${escapeHtml(m.cost)}</td></tr>`).join("")}
+            </tbody>
+          </table>
+          <p class="subclass-rule-note">※ ${escapeHtml(rules.materialNote)}</p>
+        </div>
+        <div class="subclass-rule-card">
+          <h4>4. 主職共用與重置規則</h4>
+          <ul>${rules.sharedAndReset.map(item => `<li>${escapeHtml(item)}</li>`).join("")}</ul>
+        </div>
+      </div>
+    </div>
+  ` : "";
+
+  const classTabsHtml = [
+    `<button class="subclass-tab-btn active" data-cls="1" onclick="setSubClassTab(1, this)">王族</button>`,
+    ...classes.filter(c => c.id !== 1).map(c => `<button class="subclass-tab-btn" data-cls="${c.id}" onclick="setSubClassTab(${c.id}, this)">${escapeHtml(c.name)}</button>`),
+    `<button class="subclass-tab-btn" data-cls="ALL" onclick="setSubClassTab('ALL', this)">全部職業</button>`
+  ].join("");
+
+  content.innerHTML = `
+    <div class="content-box">
+      <div class="h2-purple" style="border-bottom:2px solid #ddd; padding-bottom:8px; margin-bottom:15px;">${serverBadge}${escapeHtml(title)}</div>
+      ${rulesHtml}
+      <div class="subclass-section-title" style="margin-top:20px;">【二、全職業技能點明細】</div>
+      <div class="subclass-toolbar">
+        <input type="text" id="subclassSearchInput" class="weapon-search-input" placeholder="🔍 搜尋節點名稱、效果或技能（如 減免、聖結界）..." oninput="filterSubClassNodes()">
+        <select id="subclassTierFilter" class="weapon-class-select" onchange="filterSubClassNodes()">
+          <option value="ALL">全部節點</option>
+          <option value="AWAKENING">僅看覺醒點</option>
+          <option value="MAJOR">僅看大點（被動／技能）</option>
+        </select>
+      </div>
+      <div class="subclass-tab-bar">${classTabsHtml}</div>
+      <div id="subclassListContainer"></div>
+    </div>
+  `;
+
+  filterSubClassNodes();
+}
+
+function setSubClassTab(clsId, btnElem) {
+  currentSubClassId = clsId;
+  document.querySelectorAll(".subclass-tab-btn").forEach(b => b.classList.remove("active"));
+  if (btnElem) btnElem.classList.add("active");
+  filterSubClassNodes();
+}
+
+function filterSubClassNodes() {
+  const classes = typeof SUBCLASS_CLASSES !== "undefined" ? SUBCLASS_CLASSES : [];
+  const container = document.getElementById("subclassListContainer");
+  if (!container) return;
+
+  const keyword = (document.getElementById("subclassSearchInput")?.value || "").trim().toLowerCase();
+  const tierFilter = document.getElementById("subclassTierFilter")?.value || "ALL";
+
+  const targetClasses = currentSubClassId === "ALL"
+    ? classes
+    : classes.filter(c => c.id === currentSubClassId);
+
+  const nodeNameById = {};
+  classes.forEach(cls => {
+    nodeNameById[String(cls.awakening.id)] = cls.awakening.name;
+    cls.branches.forEach(b => {
+      b.nodes.forEach(n => {
+        nodeNameById[String(n.id)] = n.name;
+      });
+    });
+  });
+
+  const matchNode = (node, isAwakening) => {
+    if (tierFilter === "AWAKENING" && !isAwakening) return false;
+    if (tierFilter === "MAJOR" && !node.isMajor) return false;
+    if (!keyword) return true;
+    const preDisplay = nodeNameById[node.pre] || node.pre;
+    const text = `${node.name} ${node.effect} ${preDisplay} ${node.cost} ${node.note || ""}`.toLowerCase();
+    return text.includes(keyword);
+  };
+
+  const htmlParts = [];
+
+  targetClasses.forEach(cls => {
+    const showAwakening = matchNode(cls.awakening, true);
+    const matchedBranches = cls.branches.map(b => ({
+      label: b.label,
+      nodes: b.nodes.filter(n => matchNode(n, false))
+    })).filter(b => b.nodes.length > 0);
+
+    if (!showAwakening && matchedBranches.length === 0) return;
+
+    const awakeningHtml = showAwakening ? `
+      <div class="subclass-awakening-card">
+        <div class="subclass-node-top">
+          <span class="subclass-badge awakening">★ 覺醒點</span>
+          <strong class="subclass-node-name">${escapeHtml(cls.awakening.name)}</strong>
+        </div>
+        <div class="subclass-node-effect">${escapeHtml(cls.awakening.effect)}</div>
+        <div class="subclass-node-meta">
+          <span>前置：${escapeHtml(nodeNameById[cls.awakening.pre] || cls.awakening.pre)}</span>
+          <span>材料：${escapeHtml(cls.awakening.cost)}</span>
+        </div>
+      </div>
+    ` : "";
+
+    const branchesHtml = matchedBranches.map(b => `
+      <div class="subclass-branch-card">
+        <div class="subclass-branch-title">▸ ${escapeHtml(b.label)}</div>
+        <div class="subclass-node-list">
+          ${b.nodes.map(n => {
+            const badgeClass = n.isMajor ? (n.majorType === "passive" ? "major-passive" : "major-skill") : "minor";
+            const badgeLabel = n.isMajor ? `★ ${n.tier}` : `${n.tier} 階`;
+            const preDisplay = nodeNameById[n.pre] || n.pre;
+            return `
+              <div class="subclass-node-row ${n.isMajor ? "is-major" : ""}">
+                <div class="subclass-node-top">
+                  <span class="subclass-badge ${badgeClass}">${escapeHtml(badgeLabel)}</span>
+                  <strong class="subclass-node-name">${escapeHtml(n.name)}</strong>
+                </div>
+                <div class="subclass-node-effect">${escapeHtml(n.effect)}</div>
+                ${n.note ? `<div class="subclass-node-note">註：${escapeHtml(n.note)}</div>` : ""}
+                <div class="subclass-node-meta">
+                  <span>前置：${escapeHtml(preDisplay)}</span>
+                  <span>材料：${escapeHtml(n.cost)}</span>
+                </div>
+              </div>
+            `;
+          }).join("")}
+        </div>
+      </div>
+    `).join("");
+
+    htmlParts.push(`
+      <section class="subclass-class-block">
+        <div class="subclass-class-header">
+          <span>${escapeHtml(cls.name)}</span>
+        </div>
+        ${awakeningHtml}
+        <div class="subclass-branch-grid">${branchesHtml}</div>
+      </section>
+    `);
+  });
+
+  container.innerHTML = htmlParts.length > 0
+    ? htmlParts.join("")
+    : `<div class="weapon-empty">找不到符合條件的副職業技能節點</div>`;
 }
 
 // ================= 彈窗與遮罩控制函式 (防阻擋) =================

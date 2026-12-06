@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>懷舊の天堂｜舊服與新服差異介紹</title>
+  <style>
+    :root {
+      --bg-dark: #101218;
+      --bg-card: #1f2432;
+      --border-color: #2f374a;
+      --text-main: #e9edf5;
+      --text-muted: #9aa5bc;
+      --s1-accent: #4dabf7;
+      --s1-bg: rgba(77, 171, 247, 0.10);
+      --s1-border: rgba(77, 171, 247, 0.35);
+      --s2-accent: #69db7c;
+      --s2-bg: rgba(105, 219, 124, 0.12);
+      --s2-border: rgba(105, 219, 124, 0.38);
+      --purple-accent: #b197fc;
+      --green-accent: #51cf66;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Microsoft JhengHei", "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at top, #1b2130 0%, var(--bg-dark) 55%);
+      color: var(--text-main);
+      line-height: 1.7;
+      min-height: 100vh;
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(16, 18, 24, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border-color);
+      padding: 14px 20px;
+    }
+
+    .topbar-inner {
+      max-width: 1040px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .brand-title {
+      font-size: 1.25rem;
+      font-weight: 800;
+      letter-spacing: 1px;
+      background: linear-gradient(135deg, #4facfe 0%, #b197fc 55%, #69db7c 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .close-tab-btn {
+      background: #2b3245;
+      color: #fff;
+      border: 1px solid #3f4963;
+      padding: 6px 14px;
+      border-radius: 6px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.2s ease;
+    }
+
+    .close-tab-btn:hover {
+      background: #3a435c;
+    }
+
+    .container {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 24px 18px 60px;
+    }
+
+    .hero-card {
+      background: linear-gradient(145deg, rgba(31, 36, 50, 0.96), rgba(22, 26, 36, 0.96));
+      border: 1px solid var(--border-color);
+      border-radius: 14px;
+      padding: 22px 24px;
+      margin-bottom: 20px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+    }
+
+    .hero-card h1 {
+      font-size: clamp(1.3rem, 2.5vw, 1.75rem);
+      margin-bottom: 8px;
+      color: #fff;
+    }
+
+    .hero-desc {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    .nav-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 20px;
+    }
+
+    .nav-tab {
+      background: var(--bg-card);
+      color: var(--text-main);
+      border: 1px solid var(--border-color);
+      border-radius: 8px;
+      padding: 8px 15px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .nav-tab:hover {
+      border-color: var(--s2-accent);
+      color: #fff;
+    }
+
+    .nav-tab.active {
+      background: linear-gradient(135deg, #2b8a3e, #40c057);
+      border-color: #69db7c;
+      color: #fff;
+      box-shadow: 0 4px 12px rgba(64, 192, 87, 0.35);
+    }
+
+    .section-block {
+      margin-bottom: 26px;
+    }
+
+    .section-block.hidden {
+      display: none;
+    }
+
+    .section-header {
+      padding: 12px 18px;
+      background: linear-gradient(90deg, rgba(177, 151, 252, 0.16), rgba(31, 36, 50, 0.9));
+      border-left: 4px solid var(--purple-accent);
+      border-radius: 10px;
+      margin-bottom: 14px;
+    }
+
+    .section-header h2 {
+      font-size: 1.15rem;
+      color: #fff;
+    }
+
+    .diff-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      padding: 16px 18px;
+      margin-bottom: 12px;
+    }
+
+    .diff-card-title {
+      font-size: 1.02rem;
+      font-weight: 700;
+      color: #fff;
+      margin-bottom: 10px;
+    }
+
+    .compare-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    @media (max-width: 720px) {
+      .compare-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .compare-col {
+      border-radius: 10px;
+      padding: 12px 14px;
+      font-size: 0.93rem;
+    }
+
+    .compare-col.old {
+      background: var(--s1-bg);
+      border: 1px solid var(--s1-border);
+    }
+
+    .compare-col.new {
+      background: var(--s2-bg);
+      border: 1px solid var(--s2-border);
+    }
+
+    .col-badge {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 2px 9px;
+      border-radius: 999px;
+      margin-bottom: 6px;
+    }
+
+    .compare-col.old .col-badge {
+      background: rgba(77, 171, 247, 0.22);
+      color: var(--s1-accent);
+    }
+
+    .compare-col.new .col-badge {
+      background: rgba(105, 219, 124, 0.20);
+      color: var(--s2-accent);
+    }
+
+    .info-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      padding: 16px 18px;
+      margin-bottom: 12px;
+      font-size: 0.93rem;
+    }
+
+    .info-card ul {
+      padding-left: 18px;
+    }
+
+    .info-card li {
+      margin-bottom: 6px;
+    }
+
+    .passive-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 10px;
+      margin-top: 10px;
+    }
+
+    .passive-item {
+      background: var(--bg-dark);
+      border: 1px solid var(--border-color);
+      border-radius: 9px;
+      padding: 10px 13px;
+      font-size: 0.9rem;
+    }
+
+    .passive-item strong {
+      color: var(--green-accent);
+      display: block;
+      margin-bottom: 3px;
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand-title">懷舊の天堂｜舊服與新服差異介紹</div>
+      <button class="close-tab-btn" onclick="window.close()">關閉分頁</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero-card">
+      <h1>舊服與新服差異總覽</h1>
+      <p class="hero-desc">
+        新服在舊服的基礎上，針對 PvP 對戰、PvE 打怪節奏、職業技能平衡、魔防減傷與副職業系統進行全面最佳化調整，讓整體戰鬥體驗更穩定、職業特色更鮮明。
+      </p>
+    </section>
+
+    <div class="nav-tabs">
+      <button class="nav-tab active" onclick="filterSection('all', this)">全部顯示</button>
+      <button class="nav-tab" onclick="filterSection('sec-system', this)">一、新系統與介面差異</button>
+      <button class="nav-tab" onclick="filterSection('sec-pvp', this)">二、PvP 對戰差異</button>
+      <button class="nav-tab" onclick="filterSection('sec-pve', this)">三、PvE 打怪差異</button>
+      <button class="nav-tab" onclick="filterSection('sec-class', this)">四、職業技能、BOSS 與魔防</button>
+      <button class="nav-tab" onclick="filterSection('sec-subclass', this)">五、副職業與共用被動</button>
+    </div>
+
+    <!-- 一、新系統與介面差異 -->
+    <section class="section-block" id="sec-system">
+      <div class="section-header">
+        <h2>一、新系統與介面更新差異</h2>
+      </div>
+
+      <article class="info-card">
+        <div class="diff-card-title">新服專屬介面、操作與系統升級項目</div>
+        <ul>
+          <li><b>1. 優化跑步流暢度</b>：改善角色移動與動作銜接表現，跑動與走位操作更加滑順不卡頓。</li>
+          <li><b>2. 移動速度整體調降（針對 PvP 平衡）</b>：適度下修整體移動速度，避免高速拉打與追擊失衡，讓 PvP 戰術走位與技能應對更具操作空間。</li>
+          <li><b>3. 裝備視窗換新</b>：採用全新設計的裝備欄介面，版面配置更清晰美觀，查看裝備資訊更一目了然。</li>
+          <li><b>4. LHZ 輔助功能更新</b>：同步升級 LHZ 輔助系統與相關機能，日常調整與操作體驗更便利穩定。</li>
+          <li><b>5. 登入介面更新</b>：換上全新登入畫面與介面視覺設計，帶來耳目一新的遊戲體驗。</li>
+          <li><b>6. 高寵功能開放</b>：正式開放玩家跟隨輔助功能，提供更強力的輔助支援。</li>
+        </ul>
+      </article>
+    </section>
+
+    <!-- 二、PvP 對戰差異 -->
+    <section class="section-block" id="sec-pvp">
+      <div class="section-header">
+        <h2>二、PvP 對戰差異（玩家對戰）</h2>
+      </div>
+
+      <article class="diff-card">
+        <div class="diff-card-title">1. 遠距武器屬性命中</div>
+        <div class="compare-grid">
+          <div class="compare-col old">
+            <span class="col-badge">舊服</span>
+            <p>遠距武器（弓、鐵手甲）與近戰相同，同時吃力量與敏捷的命中加成。</p>
+          </div>
+          <div class="compare-col new">
+            <span class="col-badge">新服</span>
+            <p>遠距武器取消力量影響，改為純看敏捷並強化敏捷命中效益，讓遠距配點更專精。</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="diff-card">
+        <div class="diff-card-title">2. 命中、閃避與防禦穩定度</div>
+        <div class="compare-grid">
+          <div class="compare-col old">
+            <span class="col-badge">舊服</span>
+            <p>防禦隨機浮動範圍較大、無明顯等級差懲罰，閃避直接依目標數值判定。</p>
+          </div>
+          <div class="compare-col new">
+            <span class="col-badge">新服</span>
+            <p>防禦效果更穩定、命中率改為平滑曲線，且攻方降閃避可有效抵銷目標閃避；若低等打高等會有適度的命中懲罰。</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="diff-card">
+        <div class="diff-card-title">3. 遠程閃避（ER）收益</div>
+        <div class="compare-grid">
+          <div class="compare-col old">
+            <span class="col-badge">舊服</span>
+            <p>高敏捷帶來的遠程閃避加成與總上限較高。</p>
+          </div>
+          <div class="compare-col new">
+            <span class="col-badge">新服</span>
+            <p>適度下修敏捷提供的遠程閃避與總上限，避免後期遠程攻擊過於容易落空。</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="diff-card">
+        <div class="diff-card-title">4. 空手判定與整體傷害流程</div>
+        <div class="compare-grid">
+          <div class="compare-col old">
+            <span class="col-badge">舊服</span>
+            <p>空手攻擊即使未命中，也會強制造成保底傷害並視為命中。</p>
+          </div>
+          <div class="compare-col new">
+            <span class="col-badge">新服</span>
+            <p>改回先判定命中再給予保底傷害，並優化職業、天賦、防具減免與吸血等上限平衡。</p>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- 三、PvE 打怪差異 -->
+    <section class="section-block" id="sec-pve">
+      <div class="section-header">
+        <h2>三、PvE 打怪差異（玩家對怪物）</h2>
+      </div>
+
+      <article class="diff-card">
+        <div class="diff-card-title">1. 近戰與遠距打怪命中</div>
+        <div class="compare-grid">
+          <div class="compare-col old">
+            <span class="col-badge">舊服</span>
+            <p>近戰與遠距皆吃力量＋敏捷命中，且成長為單一線性。</p>
+          </div>
+          <div class="compare-col new">
+            <span class="col-badge">新服</span>
+            <p>遠距純看敏捷；近戰則在前期屬性提供較佳的命中成長，後期趨於平穩，前期練功更順暢。</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="diff-card">
+        <div class="diff-card-title">2. 怪物防禦與越級挑戰</div>
+        <div class="compare-grid">
+          <div class="compare-col old">
+            <span class="col-badge">舊服</span>
+            <p>怪物防禦與命中公式較單純，越級打怪較容易靠浮動命中。</p>
+          </div>
+          <div class="compare-col new">
+            <span class="col-badge">新服</span>
+            <p>依怪物防禦高低做平滑調整，並強化高階怪與 BOSS 的防禦表現；低等玩家越級打怪的命中上限會受到一定限制。</p>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- 四、職業技能、BOSS 與魔防 -->
+    <section class="section-block" id="sec-class">
+      <div class="section-header">
+        <h2>四、職業技能、BOSS 與魔防調整</h2>
+      </div>
+
+      <article class="diff-card">
+        <div class="diff-card-title">1. BOSS 戰鬥體驗與數值結構重塑</div>
+        <div class="compare-grid">
+          <div class="compare-col old">
+            <span class="col-badge">舊服</span>
+            <p>BOSS 回血量高、負面狀態（DEBUFF）頻繁且種類多，加上傷害浮動過大，容易讓玩家在提升攻擊與防禦機體後仍難以感受到明顯成長差異。</p>
+          </div>
+          <div class="compare-col new">
+            <span class="col-badge">新服</span>
+            <p>改為「高血量、適中回血」的持久戰設計，傷害改為平滑上升、拉長 DEBUFF 施放間隔，徹底改善舊版體驗，讓裝備與防禦的提升更有感。</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="diff-card">
+        <div class="diff-card-title">2. 首領對高等玩家的傷害調整</div>
+        <div class="compare-grid">
+          <div class="compare-col old">
+            <span class="col-badge">舊服</span>
+            <p>首領普通攻擊不因玩家等級過高而額外增傷。</p>
+          </div>
+          <div class="compare-col new">
+            <span class="col-badge">新服</span>
+            <p>當玩家等級大幅高於首領基準時，首領普攻會隨等級差逐步提高傷害，維持高階首領威脅性。</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="diff-card">
+        <div class="diff-card-title">3. 騎士「衝擊之暈」支援單手劍</div>
+        <div class="compare-grid">
+          <div class="compare-col old">
+            <span class="col-badge">舊服</span>
+            <p>僅能使用雙手劍施放衝擊之暈。</p>
+          </div>
+          <div class="compare-col new">
+            <span class="col-badge">新服</span>
+            <p>開放單手劍也能施放衝擊之暈，提供持盾戰術選擇，但單手劍的暈眩時間較雙手劍短。</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="diff-card">
+        <div class="diff-card-title">4. 治療類法術隨智力成長</div>
+        <div class="compare-grid">
+          <div class="compare-col old">
+            <span class="col-badge">舊服</span>
+            <p>各職業的補血倍率固定，無法透過提升智力彌補職業折減。</p>
+          </div>
+          <div class="compare-col new">
+            <span class="col-badge">新服</span>
+            <p>法師與幻術師維持滿額補血；其餘職業可隨智力提升逐步拉高治療效率，智力夠高時也能達到完整補血效果。</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="diff-card">
+        <div class="diff-card-title">5. 抗魔（MR）減傷與武器技能</div>
+        <div class="compare-grid">
+          <div class="compare-col old">
+            <span class="col-badge">舊服</span>
+            <p>魔防減傷分段較粗糙，且武器技能額外存在機率性傷害二度減半機制。</p>
+          </div>
+          <div class="compare-col new">
+            <span class="col-badge">新服</span>
+            <p>改為全段平滑遞減的魔防公式並設有減傷上限保護，同時移除舊版重複減半機制，使魔法與武技傷害更穩定可預期。</p>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- 五、副職業與共用被動 -->
+    <section class="section-block" id="sec-subclass">
+      <div class="section-header">
+        <h2>五、副職業系統與「未習得技能」差異</h2>
+      </div>
+
+      <article class="info-card">
+        <div class="diff-card-title">1. 本職／副職習得 vs 技能卡取得狀態</div>
+        <ul>
+          <li><b>舊服</b>：只要角色身上帶有技能狀態（包含透過技能卡取得），即可發揮完整倍率。</li>
+          <li><b>新服</b>：強調職業與副職業養成價值——只有「本職已習得」或「透過副職業大點習得」的技能才能發揮 100% 完整效果；若僅透過技能卡取得部分核心增傷狀態（如烈焰之魂、雙重破壞、屬性之火、燃燒鬥志、衝擊士氣），增傷幅度會折半或無法觸發額外效果。</li>
+        </ul>
+      </article>
+
+      <article class="info-card">
+        <div class="diff-card-title">2. 副職業系統與七大共用被動</div>
+        <p style="color: var(--text-muted); margin-bottom: 10px;">
+          七大職業皆設有副職業技能樹（包含覺醒點與多條小點／大點分支），並設有學習上限。只要「主職達一轉以上」或「副職習得對應被動大點」，即可啟用以下共用被動效果：
+        </p>
+        <div class="passive-grid">
+          <div class="passive-item">
+            <strong>王族【統御三軍】</strong>
+            組隊分享經驗額外提升。
+          </div>
+          <div class="passive-item">
+            <strong>騎士【盾甲專精】</strong>
+            裝備盾牌時降低受到的物理與魔法傷害；裝備臂甲時提升造成的物理與魔法傷害。
+          </div>
+          <div class="passive-item">
+            <strong>妖精【大自然的餽贈】</strong>
+            受到治癒類技能的補血量額外提升。
+          </div>
+          <div class="passive-item">
+            <strong>法師【法術奧義】</strong>
+            魔法攻擊有機率觸發爆擊傷害。
+          </div>
+          <div class="passive-item">
+            <strong>黑妖【移行幻影】</strong>
+            有機率完全迴避物理攻擊。
+          </div>
+          <div class="passive-item">
+            <strong>龍騎士【龍族血脈】</strong>
+            大幅提升角色最大血量上限。
+          </div>
+          <div class="passive-item">
+            <strong>幻術師【幻術的意念】</strong>
+            魔法攻擊有機率無視目標魔防（魔防穿透）。
+          </div>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <script>
+    function filterSection(targetId, btn) {
+      document.querySelectorAll('.nav-tab').forEach(b => b.classList.remove('active'));
+      if (btn) btn.classList.add('active');
+
+      document.querySelectorAll('.section-block').forEach(sec => {
+        if (targetId === 'all' || sec.id === targetId) {
+          sec.classList.remove('hidden');
+        } else {
+          sec.classList.add('hidden');
+        }
+      });
+    }
+  </script>
+</body>
+</html>
