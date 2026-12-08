@@ -33,7 +33,7 @@ const DATA_SERVER_1 = [
   <button class="download-btn" onclick="open10clockevent()">※每日十點無限大賽※</button>
   <button class="download-btn" onclick="openClanComeIn()">※AT團申請※</button><BR><BR>
 
-  <span class="h2-red">《 歡慶周年活動 》</span><br>
+  <span class="h2-red">《 歡慶週年活動 》</span><br>
   <span class="data-block">週年慶活動持續兩周12/06~12/20，活動期間贊助加倍元寶1:100<BR>
   12/20重啟後將回收歡樂谷卷軸與週年印記<BR>
   新增新手歡樂谷、歡樂谷兩個地圖，強度有所差別，獲取物品也不同<BR>
@@ -44,6 +44,12 @@ const DATA_SERVER_1 = [
   擊殺數量與新手歡樂谷共用數量，由傳送師傳送，請小心選擇傳送地點<BR>
   周年慶活動期間，恢復惡棍地痞出沒，每天早晚3、6、9、12點，每波50隻隨機地圖出沒，請注意廣播<BR>
   </span><BR>
+          <span class="h2-blue">★★ 2026/12/08 更新內容 ★★</span><br>
+	  <span class="data-block">修正黑妖暗隱術可普攻後破除隱身<BR>
+    週年慶活動期間無限大戰BOSS更換為傑克船長<BR>
+    BOSS的蓄力狀態特效調整明顯化<BR>
+    歡樂谷怪物數量調降15%，新手歡樂谷無調整<BR>
+	  </span><BR>	
         <span class="h2-blue">★★ 2026/12/07 更新內容 ★★</span><br>
 	  <span class="data-block">學院戰場調降擊殺小怪1200->1000召喚暗黑刀神<BR>
     拍賣場更新可查詢前100筆歷史拍賣紀錄<BR>
