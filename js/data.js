@@ -46,7 +46,7 @@ const DATA_SERVER_1 = [
   </span><BR>
           <span class="h2-blue">★★ 2026/12/08 更新內容 ★★</span><br>
 	  <span class="data-block">修正黑妖暗隱術可普攻後破除隱身<BR>
-    週年慶活動期間無限大戰BOSS更換為傑克船長<BR>
+    週年慶活動期間無限大戰最終BOSS更換為傑克船長<BR>
     BOSS的蓄力狀態特效調整明顯化<BR>
     歡樂谷怪物數量調降15%，新手歡樂谷無調整<BR>
 	  </span><BR>	
