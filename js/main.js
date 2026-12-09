@@ -348,7 +348,7 @@ function renderSubClassSystem(content, serverBadge, title) {
       <div class="subclass-section-title">【一、副職業系統基本規則】</div>
       <div class="subclass-rules-grid">
         <div class="subclass-rule-card">
-          <h4>1. 學習上限（預設值，依 server_event 設定）</h4>
+          <h4>1. 學習上限</h4>
           <ul>${rules.limits.map(item => `<li>${escapeHtml(item)}</li>`).join("")}</ul>
         </div>
         <div class="subclass-rule-card">
@@ -388,7 +388,7 @@ function renderSubClassSystem(content, serverBadge, title) {
         <select id="subclassTierFilter" class="weapon-class-select" onchange="filterSubClassNodes()">
           <option value="ALL">全部節點</option>
           <option value="AWAKENING">僅看覺醒點</option>
-          <option value="MAJOR">僅看大點（被動／技能）</option>
+          <option value="MAJOR">僅看精選（被動／技能）</option>
         </select>
       </div>
       <div class="subclass-tab-bar">${classTabsHtml}</div>

@@ -21,7 +21,15 @@ DATA_SERVER_2[0] = `
   <button class="download-btn" onclick="openClanComeIn()">※AT團申請※</button><BR><BR>
 
   <span class="h2-blue">★★ 新服更新內容 ★★</span><br>
-  <span class="data-block">開服日期：2026年12月12日</span>
+  <span class="data-block">正式開服日期：2026年12月12日<br>
+  載點已開放，請至下載專區查看<br>
+  許多活動與道具依玩家進度陸續開放，道具、裝備與舊服大致相同，唯計算公式重新調整，可查看上方與舊服差異說明。<BR>
+  略為增加效益差的地圖怪物的金幣量，提升部分地圖的掛機效益<BR>
+  修正殷海薩經驗累積功能，離線或待在安全區域，可累積經驗2倍效果，8小時左右可累積100%滿額<BR>
+  副職業經驗點，由等級經驗值轉換，轉生越高，副職業經驗點轉換越多，抽取藥劑金幣商店即可購買<BR>
+  抽取藥劑99等才可使用，0~9轉抽取不會調級，10轉後每次會抽取至95等，可額外獲取副職業經驗點<BR>
+  陸續新增中...<BR>
+  </span>
 `;
 
 // 2: 特色介紹
@@ -224,7 +232,7 @@ DATA_SERVER_2[3] = `<span style="color:red; font-size:1.3rem; font-weight:bold;"
   ------------------------------------------<BR>
   <BR><span style="color:red; font-size:1.3rem; font-weight:bold;">◎幻術師簡介◎</span><br>
   <span class="data-block">基礎生命上限：3100<BR>
-  <span style="color:#CC0088">※奇古獸普攻30%機率無視魔防(穿透聖界)</span><br>
+  <span style="color:#CC0088">※奇古獸普攻20%機率無視魔防(穿透聖界)</span><br>
   <span style="color:#CC0088">※一轉後：10%機率魔法傷害無視魔防</span><br>
   <br><span style="color:red; font-size:1.2rem; font-weight:bold;">◎幻術師天賦◎</span><br>
   <span style="color:#28a745; font-weight:bold;">【心靈爆破】</span><br>
@@ -408,7 +416,22 @@ DATA_SERVER_2[9] = `<span class="h2-red">永久藥水</span><br>
   `;
 
 // 12: 下載專區
-DATA_SERVER_2[12] = `<span class="data-block">建置中</span>`;
+DATA_SERVER_2[12] = `<span class="h2-red">遊戲主程式</span><BR>
+  <button class="download-btn" onclick="window.open('https://drive.google.com/file/d/1WQnPN2iuCGRzVilwW5L38MEIU3CMPalN/view?usp=drive_link','_blank')">載點1 (Google Drive)</button>
+  <button class="download-btn" onclick="window.open('https://drive.google.com/file/d/1FTfmcAglheLTSsR0ZmH6KAIdCq9fHBht/view?usp=drive_link','_blank')">載點2 (Google Drive)</button>
+  <button class="download-btn" onclick="window.open('https://u.pcloud.link/publink/show?code=XZJ1WDJZrNkd4tIMXGyh87vzhrIRUjLeHnjy','_blank')">載點3 (備用)</button>
+  <br><br>
+  <span class="data-block">
+    下載後解壓縮，解壓縮密碼：<strong style="color:red;">1234</strong>，執行 Login.exe 更新完成即可登入<br>
+    如有問題可先至疑難雜症查看常見問題解決方式，仍無法解決可聯繫客服協助處理。
+  </span>
+  <br><br>
+  <span class="h2-red">切換新版天堂補丁</span><BR>
+  <button class="download-btn" onclick="window.open('https://drive.google.com/file/d/1v7CcMeraB-yeqEP_8N6rMUZe9o2NfFnS/view?usp=drive_link','_blank')">載點1 (Google Drive)</button>
+  <br><br>
+  <span class="data-block">
+    解壓縮後放入舊版天堂目錄裡，點兩下執行檔案，等待自動吃檔完成。
+  </span>`;
 
 // 13: 贊助相關
 DATA_SERVER_2[13] = `<button class="download-btn" onclick="openDisclaimer()">※※免責聲明※※</button><BR><BR>
