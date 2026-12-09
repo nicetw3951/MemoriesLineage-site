@@ -1466,7 +1466,7 @@ const DATA_SERVER_1 = [
     如有問題可先至疑難雜症查看常見問題解決方式，仍無法解決可聯繫客服協助處理。
   </span>
   <br><br>
-  <span class="h2-red">切換新版天堂補丁</span><BR>
+  <span class="h2-red">切換新版懷舊天堂補丁</span><BR>
   <button class="download-btn" onclick="window.open('https://drive.google.com/file/d/1e_RFHq3K-HG5f4p9BEP77LvRUDgQ-azq/view?usp=drive_link','_blank')">載點1 (Google Drive)</button>
   <br><br>
   <span class="data-block">
