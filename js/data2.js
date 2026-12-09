@@ -427,7 +427,7 @@ DATA_SERVER_2[12] = `<span class="h2-red">遊戲主程式</span><BR>
     如有問題可先至疑難雜症查看常見問題解決方式，仍無法解決可聯繫客服協助處理。
   </span>
   <br><br>
-  <span class="h2-red">切換懷舊天堂補丁</span><BR>
+  <span class="h2-red">切換舊版懷舊天堂補丁</span><BR>
   <button class="download-btn" onclick="window.open('https://drive.google.com/file/d/1v7CcMeraB-yeqEP_8N6rMUZe9o2NfFnS/view?usp=drive_link','_blank')">載點1 (Google Drive)</button>
   <br><br>
   <span class="data-block">
