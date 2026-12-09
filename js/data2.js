@@ -431,7 +431,7 @@ DATA_SERVER_2[12] = `<span class="h2-red">遊戲主程式</span><BR>
   <button class="download-btn" onclick="window.open('https://drive.google.com/file/d/1v7CcMeraB-yeqEP_8N6rMUZe9o2NfFnS/view?usp=drive_link','_blank')">載點1 (Google Drive)</button>
   <br><br>
   <span class="data-block">
-    解壓縮後放入舊版天堂目錄裡，點兩下執行檔案，等待自動吃檔完成。
+    解壓縮後放入新版天堂目錄裡，點兩下執行檔案，等待自動吃檔完成。
   </span>`;
 
 // 13: 贊助相關
