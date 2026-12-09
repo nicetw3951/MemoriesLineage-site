@@ -18,10 +18,11 @@ DATA_SERVER_2[0] = `
   <button class="download-btn" onclick="openAcademyBattle()">※每日九點二十分學院戰場※</button>
   <button class="download-btn" onclick="open9clock40event()">※每日九點四十分寶藏地宮※</button>
   <button class="download-btn" onclick="open10clockevent()">※每日十點無限大賽※</button>
-  <button class="download-btn" onclick="openClanComeIn()">※AT團申請※</button><BR><BR>
+  <button class="download-btn" onclick="openClanComeInS2()">※AT團申請※</button><BR><BR>
 
   <span class="h2-blue">★★ 新服更新內容 ★★</span><br>
   <span class="data-block">正式開服日期：2026年12月12日<br>
+  事前開服推廣禮包開跑，詳細請至推廣相關查看<br>
   載點已開放，請至下載專區查看<br>
   許多活動與道具依玩家進度陸續開放，道具、裝備與舊服大致相同，唯計算公式重新調整，可查看上方與舊服差異說明。<BR>
   略為增加效益差的地圖怪物的金幣量，提升部分地圖的掛機效益<BR>
@@ -451,7 +452,33 @@ DATA_SERVER_2[13] = `<button class="download-btn" onclick="openDisclaimer()">※
   單次開啟獲得400元寶、100萬天幣，總共12000元寶、3000萬天幣</span><BR>`;
 
 // 14: 推廣相關
-DATA_SERVER_2[14] = `<span class="data-block">建置中</span>`;
+DATA_SERVER_2[14] = `
+  <span class="h2-red">《 事前開服推廣禮包 》</span><br>
+  <span class="data-block">
+    即日起至12/12 23:59前，完成以下步驟，於開服後領取事前開服推廣禮包。<br>
+    一個LINE帳號與一個FB帳號，限領一次。<br>
+    請點擊此連結：<a href="https://www.facebook.com/share/p/1BaWBuzd19/" target="_blank" style="color: #4ea1f3; font-weight: bold; text-decoration: underline;">https://www.facebook.com/share/p/1BaWBuzd19/</a>，並在任意5個公開FB私服社團分享。<br>
+    回報LINE客服：@774twnfm，必須有兩項（缺一不可）：<br>
+    1. 你分享到的社團文章截圖。<br>
+    2. 你在社團裡的文章連結網址，網址沒看到內容則不發放。<br>
+  </span><br>
+  <span class="h2-blue">事前開服推廣禮包內容：</span><br>
+  <span class="data-block">
+    FB推廣徽章(七天綁)、金幣300萬、懷舊代幣(綁)*250、名譽貨幣(綁)*100、巧克力蛋糕(綁)*100、200%經驗藥水(綁)*100
+  </span><br><br>
+  <span class="h2-green">FB推廣徽章效果：</span><br>
+  <span class="data-block">
+    血量+200、經驗+10%、近傷、近命、遠傷、遠命、魔攻都+2、防禦-2
+  </span><br><br>
+  <span class="h2-purple">推薦公開 FB 私服社團連結(其他公開社團也可以)：</span><br>
+  <span class="data-block">
+    1. <a href="https://www.facebook.com/share/g/1E8bWGWxxB/" target="_blank" style="color: #4ea1f3; text-decoration: underline;">https://www.facebook.com/share/g/1E8bWGWxxB/</a><br>
+    2. <a href="https://www.facebook.com/share/g/1JEXSJPmrb/" target="_blank" style="color: #4ea1f3; text-decoration: underline;">https://www.facebook.com/share/g/1JEXSJPmrb/</a><br>
+    3. <a href="https://www.facebook.com/share/g/1Ht2deT7v2/" target="_blank" style="color: #4ea1f3; text-decoration: underline;">https://www.facebook.com/share/g/1Ht2deT7v2/</a><br>
+    4. <a href="https://www.facebook.com/share/g/1F5aS6hbqh/" target="_blank" style="color: #4ea1f3; text-decoration: underline;">https://www.facebook.com/share/g/1F5aS6hbqh/</a><br>
+    5. <a href="https://www.facebook.com/share/g/1FJbhBcGtA/" target="_blank" style="color: #4ea1f3; text-decoration: underline;">https://www.facebook.com/share/g/1FJbhBcGtA/</a>
+  </span>
+`;
 
 // 二服「武器介紹」(索引 6) 暫時維持與一服相同，待二服武器數據更新完成後再取消註解啟用
 // DATA_SERVER_2[6] = "__WEAPON_SHOWCASE_S2__";

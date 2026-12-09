@@ -45,6 +45,23 @@ function openClanComeIn() {
   `);
 }
 
+function openClanComeInS2() {
+  openCustomModal(`
+    <div class="modal-article">
+      <h2 style="color:red; text-align:center;">※※ 新服 AT團申請 ※※</h2>
+      <p>1. 人數至少5人加入LINE群組，並創立好血盟，AT成員需加入血盟。</p>
+      <p>2. 留言血盟名稱與標註GM、AT成員在社群的名子，查核血盟與LINE群組後，依照人數發放禮包。</p>
+      <p>3. 一個LINE帳號只可領取一份AT團禮包，一個角色只能開啟一個AT禮包，角色超過七轉無法開啟禮包。</p>
+      <p>4. 人數確認後不得再追加新增，請人員到齊後再提出申請!</p>
+      <p>5. 禮包內容物: AT新手護身符(三日綁)、金幣*三百萬、懷舊代幣(綁)*250、巧克力蛋糕(綁)*100、名譽貨幣(綁)*100、經驗藥水200%(綁)*100</p>
+      <p>AT新手護身符(三日綁)效果: 血量+300、魔量+200、經驗+20%、回血+10、回魔、魔防、物減、魔減都+5、力、敏、智、近傷、近命、遠傷、遠命、魔攻都+2、防禦-2</p>
+      <div style="text-align:center; margin-top:20px;">
+        <button class="download-btn" onclick="closeCustomModal()">關閉視窗</button>
+      </div>
+    </div>
+  `);
+}
+
 function openCastleWar() {
   openCustomModal(`
     <div class="modal-article">
