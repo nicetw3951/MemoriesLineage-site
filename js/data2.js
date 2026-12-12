@@ -131,9 +131,10 @@ DATA_SERVER_2[2] = `<details style="cursor: pointer;">
 // 3: 職業介紹
 DATA_SERVER_2[3] = `<span style="color:red; font-size:1.3rem; font-weight:bold;">◎王族簡介◎</span><br>
   <span class="data-block">基礎生命上限：3500<BR>
-  <span style="color:#CC0088">※可創立血盟攻城宣戰，升級血盟可強化盟友能力</span><br>
-  <span style="color:#CC0088">※一轉後：王族組隊加成25%</span><BR>
+  <span style="color:#CC0088">※可升級血盟可強化盟友能力</span><br>
+  <span style="color:#CC0088">※一轉後：王族組隊經驗加成25%</span><BR>
   <span style="color:#CC0088">※衝擊士氣，僅王族職業額外12%機率造成120%傷害</span><BR>
+  <span style="color:#CC0088">※被施放精準目標的怪物與玩家，物理承受傷害+10%</span><BR>
   <BR><span style="color:red; font-size:1.2rem; font-weight:bold;">◎王族天賦◎</span><br>
   <span style="color:#28a745; font-weight:bold;">【金剛護體】</span><br>
   被攻擊時有機率[無敵]1秒，每加1點發動率增加1%。<br>
@@ -432,6 +433,13 @@ DATA_SERVER_2[12] = `<span class="h2-red">遊戲主程式</span><BR>
   <br><br>
   <span class="data-block">
     解壓縮後放入新版天堂目錄裡，點兩下執行檔案，等待自動吃檔完成。
+  </span>
+  <br><br>
+  <span class="h2-red">登入器補丁</span><BR>
+  <button class="download-btn" onclick="window.open('https://drive.google.com/file/d/1CO43MISB9C3gW2wWq7MBlruuOiONcQ1h/view?usp=drive_link','_blank')">載點1 (Google Drive)</button>
+  <br><br>
+  <span class="data-block">
+    解壓縮後放入新版天堂目錄裡，點兩下執行檔案，等待自動吃檔完成。
   </span>`;
 
 // 13: 贊助相關
@@ -442,8 +450,8 @@ DATA_SERVER_2[13] = `<button class="download-btn" onclick="openDisclaimer()">※
   請玩家確認是出自於個人意願贊助伺服器，贊助後無法退費。</span><BR><br>
   <span class="h2-blue">LINE管理員：@774twnfm<BR>
   或按右下 Donate 按鈕掃描 QR 碼</span><BR><BR>
-  <span class="h2-purple">開服前一個月贊助方案選擇如下：<BR>
-  1.每月寶箱100元(限制一個LINE帳號，每月只能購買一次)。 2.新手基礎禮包100元。</span><BR>
+  <span class="h2-purple">新服一個月內贊助方案如下(只有這兩項)：<BR>
+   1.新手基礎禮包100元。 2.每月寶箱100元(限制一個LINE帳號，每月只能購買一次)</span><BR>
   <BR><span class="h2-green">新手基礎禮包100元 (內容物皆可轉移)：</span><BR>
   <span class="data-block">+7新手商店武器製作圖紙(自選)、經驗娃娃LV4、VIP4、海音戰場徽章(第四階段)、傲慢的祝福水晶LV4、<BR>
   白娃娃30箱、白變身卡30箱、天幣500萬、1000元寶</span><BR>
