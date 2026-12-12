@@ -1466,8 +1466,8 @@ const DATA_SERVER_1 = [
     如有問題可先至疑難雜症查看常見問題解決方式，仍無法解決可聯繫客服協助處理。
   </span>
   <br><br>
-  <span class="h2-red">切換新版懷舊天堂補丁</span><BR>
-  <button class="download-btn" onclick="window.open('https://drive.google.com/file/d/1CO43MISB9C3gW2wWq7MBlruuOiONcQ1h/view?usp=drive_link','_blank')">載點1 (Google Drive)</button>
+  <span class="h2-red">切換新版懷舊天堂補丁 v3</span><BR>
+  <button class="download-btn" onclick="window.open('https://drive.google.com/file/d/1ZQ4mwvQEwz-KU60C6y07h3RYP60MLBdP/view?usp=drive_link','_blank')">載點1 (Google Drive)</button>
   <br><br>
   <span class="data-block">
     解壓縮後放入舊版天堂目錄裡，點兩下執行檔案，等待自動吃檔完成，執行 launcher.exe 登入。
