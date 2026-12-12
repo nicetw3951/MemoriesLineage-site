@@ -14,11 +14,16 @@ DATA_SERVER_2[0] = `
   <button class="download-btn" onclick="openBountySheriffDesc()">※江湖懸賞活動※</button>
   <button class="download-btn" onclick="openBossSkillDesc()">※BOSS多重施法說明※</button>
   <button class="download-btn" disabled style="text-decoration: line-through; opacity: 0.55; cursor: not-allowed;">※周六八點奇岩攻城戰(未開放)※</button>
-  <button class="download-btn" onclick="openSurvivalEvent()">※每日九點大逃殺※</button>
-  <button class="download-btn" onclick="openAcademyBattle()">※每日九點二十分學院戰場※</button>
-  <button class="download-btn" onclick="open9clock40event()">※每日九點四十分寶藏地宮※</button>
+  <button class="download-btn" disabled style="text-decoration: line-through; opacity: 0.55; cursor: not-allowed;">※每日九點大逃殺※</button>
+  <button class="download-btn" disabled style="text-decoration: line-through; opacity: 0.55; cursor: not-allowed;">※每日九點二十分學院戰場※</button>
+  <button class="download-btn" onclick="open9clock40event()">※每日九點三十分寶藏地宮※</button>
   <button class="download-btn" onclick="open10clockevent()">※每日十點無限大賽※</button>
   <button class="download-btn" onclick="openClanComeInS2()">※AT團申請※</button><BR><BR>
+
+    <span class="h2-blue">★★ 2026/12/12 更新內容 ★★</span><br>
+	  <span class="data-block">請玩家務必到下載專區下載新服補丁，以獲得最佳遊戲體驗<BR>
+    衝等活動進行中，最先達LV99前10名獲得1000元寶，各職業前5名達LV90，獲得500元寶<BR>
+	  </span><BR>	
 
   <span class="h2-blue">★★ 新服更新內容 ★★</span><br>
   <span class="data-block">正式開服日期：2026年12月12日<br>
