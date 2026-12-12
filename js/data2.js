@@ -429,7 +429,7 @@ DATA_SERVER_2[12] = `<span class="h2-red">遊戲主程式</span><BR>
   <button class="download-btn" onclick="window.open('https://u.pcloud.link/publink/show?code=XZJ1WDJZrNkd4tIMXGyh87vzhrIRUjLeHnjy','_blank')">載點3 (備用)</button>
   <br><br>
   <span class="data-block">
-    下載後解壓縮，解壓縮密碼：<strong style="color:red;">1234</strong>，執行 Login.exe 更新完成即可登入<br>
+    下載後解壓縮，解壓縮密碼：<strong style="color:red;">1234</strong>，執行 launcher.exe 更新完成即可登入<br>
     如有問題可先至疑難雜症查看常見問題解決方式，仍無法解決可聯繫客服協助處理。
   </span>
   <br><br>
@@ -437,14 +437,14 @@ DATA_SERVER_2[12] = `<span class="h2-red">遊戲主程式</span><BR>
   <button class="download-btn" onclick="window.open('https://drive.google.com/file/d/1v7CcMeraB-yeqEP_8N6rMUZe9o2NfFnS/view?usp=drive_link','_blank')">載點1 (Google Drive)</button>
   <br><br>
   <span class="data-block">
-    解壓縮後放入新版天堂目錄裡，點兩下執行檔案，等待自動吃檔完成。
+    解壓縮後放入新版天堂目錄裡，點兩下執行檔案，等待自動吃檔完成，執行 launcher.exe 登入。
   </span>
   <br><br>
   <span class="h2-red">登入器補丁</span><BR>
   <button class="download-btn" onclick="window.open('https://drive.google.com/file/d/1CO43MISB9C3gW2wWq7MBlruuOiONcQ1h/view?usp=drive_link','_blank')">載點1 (Google Drive)</button>
   <br><br>
   <span class="data-block">
-    解壓縮後放入新版天堂目錄裡，點兩下執行檔案，等待自動吃檔完成。
+    解壓縮後放入新版天堂目錄裡，點兩下執行檔案，等待自動吃檔完成，執行 launcher.exe 登入。
   </span>`;
 
 // 13: 贊助相關

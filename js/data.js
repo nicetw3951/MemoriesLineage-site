@@ -1470,7 +1470,7 @@ const DATA_SERVER_1 = [
   <button class="download-btn" onclick="window.open('https://drive.google.com/file/d/1CO43MISB9C3gW2wWq7MBlruuOiONcQ1h/view?usp=drive_link','_blank')">載點1 (Google Drive)</button>
   <br><br>
   <span class="data-block">
-    解壓縮後放入舊版天堂目錄裡，點兩下執行檔案，等待自動吃檔完成。
+    解壓縮後放入舊版天堂目錄裡，點兩下執行檔案，等待自動吃檔完成，執行 launcher.exe 登入。
   </span>
   <br><br>
   <span class="h2-red">LinhelperZ (輔助程式設定檔)</span><BR>
