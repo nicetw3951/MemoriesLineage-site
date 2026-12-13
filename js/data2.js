@@ -20,11 +20,15 @@ DATA_SERVER_2[0] = `
   <button class="download-btn" onclick="open10clockevent()">※每日十點無限大賽※</button>
   <button class="download-btn" onclick="openClanComeInS2()">※AT團申請※</button><BR><BR>
 
-    <span class="h2-blue">★★ 2026/12/12 更新內容 ★★</span><br>
-	  <span class="data-block">請玩家務必到下載專區下載新服補丁，以獲得最佳遊戲體驗<BR>
-    衝等活動進行中，最先達LV99前10名獲得1000元寶，各職業前5名達LV90，獲得500元寶<BR>
-	  </span><BR>	
-
+  <span class="h2-red">《 新服衝等活動進行中 》</span><br>
+  <span class="data-block">
+    <strong>全服 LV99 獎勵</strong>｜全服最先達到 LV99 的 10 名玩家，每人可獲得 <strong>1,000 元寶</strong>。<br>
+    <strong>各職業 LV90 獎勵</strong>｜各職業最先達到 LV90 的 5 名玩家，每人可獲得 <strong>500 元寶</strong>。
+  </span><br>
+  <br>
+  <span class="h2-blue">★★ 2026/12/12 更新內容 ★★</span><br>
+  <span class="data-block">請玩家務必到下載專區下載新服補丁，以獲得最佳遊戲體驗</span><br>
+  <br>
   <span class="h2-blue">★★ 新服更新內容 ★★</span><br>
   <span class="data-block">正式開服日期：2026年12月12日<br>
   事前開服推廣禮包開跑，詳細請至推廣相關查看<br>
