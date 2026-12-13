@@ -26,6 +26,9 @@ DATA_SERVER_2[0] = `
     <strong>各職業 LV90 獎勵</strong>｜各職業最先達到 LV90 的 5 名玩家，每人可獲得 <strong>500 元寶</strong>。
   </span><br>
   <br>
+  <span class="h2-blue">★★ 2026/12/13 更新內容 ★★</span><br>
+  <span class="data-block">開放FB推廣可獲取推廣禮盒，詳細可至推廣相關查看</span><br>
+  <br>
   <span class="h2-blue">★★ 2026/12/12 更新內容 ★★</span><br>
   <span class="data-block">請玩家務必到下載專區下載新服補丁，以獲得最佳遊戲體驗</span><br>
   <br>
@@ -470,22 +473,18 @@ DATA_SERVER_2[13] = `<button class="download-btn" onclick="openDisclaimer()">※
 
 // 14: 推廣相關
 DATA_SERVER_2[14] = `
-  <span class="h2-red">《 事前開服推廣禮包 》</span><br>
+  <span class="h2-red">《 推廣禮包 》</span><br>
   <span class="data-block">
-    即日起至12/12 23:59前，完成以下步驟，於開服後領取事前開服推廣禮包。<br>
+    完成以下步驟，可領取推廣禮盒。<br>
     一個LINE帳號與一個FB帳號，限領一次。<br>
     請點擊此連結：<a href="https://www.facebook.com/share/p/1BaWBuzd19/" target="_blank" style="color: #4ea1f3; font-weight: bold; text-decoration: underline;">https://www.facebook.com/share/p/1BaWBuzd19/</a>，並在任意5個公開FB私服社團分享。<br>
     回報LINE客服：@774twnfm，必須有兩項（缺一不可）：<br>
     1. 你分享到的社團文章截圖。<br>
-    2. 你在社團裡的文章連結網址，網址沒看到內容則不發放。<br>
+    2. 你在社團裡的文章連結網址。<br>
   </span><br>
-  <span class="h2-blue">事前開服推廣禮包內容：</span><br>
+  <span class="h2-blue">推廣禮盒內容：</span><br>
   <span class="data-block">
-    FB推廣徽章(七天綁)、金幣300萬、懷舊代幣(綁)*250、名譽貨幣(綁)*100、巧克力蛋糕(綁)*100、200%經驗藥水(綁)*100
-  </span><br><br>
-  <span class="h2-green">FB推廣徽章效果：</span><br>
-  <span class="data-block">
-    血量+200、經驗+10%、近傷、近命、遠傷、遠命、魔攻都+2、防禦-2
+    懷舊幣*250、元寶*100<BR>
   </span><br><br>
   <span class="h2-purple">推薦公開 FB 私服社團連結(其他公開社團也可以)：</span><br>
   <span class="data-block">
