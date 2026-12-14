@@ -22,8 +22,8 @@ DATA_SERVER_2[0] = `
 
   <span class="h2-red">《 新服衝等活動進行中 》</span><br>
   <span class="data-block">
-    <strong>全服 LV99 獎勵</strong>｜全服最先達到 LV99 的 10 名玩家，每人可獲得 <strong>1,000 元寶</strong>。<br>
-    <strong>各職業 LV90 獎勵</strong>｜各職業最先達到 LV90 的 5 名玩家，每人可獲得 <strong>500 元寶</strong>。
+    <strong>全服 LV99 獎勵</strong>｜全服最先達到 LV99 的 10 名玩家，每人可獲得 <strong>1,000 元寶(直接發放在背包內)</strong>。<br>
+    <strong>各職業 LV90 獎勵</strong>｜各職業最先達到 LV90 的 5 名玩家，每人可獲得 <strong>500 元寶(直接發放在背包內)</strong>。
   </span><br>
   <br>
   <span class="h2-blue">★★ 2026/12/13 更新內容 ★★</span><br>
@@ -476,17 +476,16 @@ DATA_SERVER_2[14] = `
   <span class="h2-red">《 推廣禮包 》</span><br>
   <span class="data-block">
     完成以下步驟，可領取推廣禮盒。<br>
-    一個LINE帳號與一個FB帳號，限領一次。<br>
     請點擊此連結：<a href="https://www.facebook.com/share/p/1BaWBuzd19/" target="_blank" style="color: #4ea1f3; font-weight: bold; text-decoration: underline;">https://www.facebook.com/share/p/1BaWBuzd19/</a>，並在任意5個公開FB私服社團分享。<br>
     回報LINE客服：@774twnfm，必須有兩項（缺一不可）：<br>
     1. 你分享到的社團文章截圖。<br>
     2. 你在社團裡的文章連結網址。<br>
   </span><br>
-  <span class="h2-blue">推廣禮盒內容：</span><br>
+  <span class="h2-blue">推廣禮包內容：</span><br>
   <span class="data-block">
     懷舊幣*250、元寶*100<BR>
   </span><br><br>
-  <span class="h2-purple">推薦公開 FB 私服社團連結(其他公開社團也可以)：</span><br>
+  <span class="h2-purple">列出5個公開 FB 私服社團連結(其他公開社團也可以)：</span><br>
   <span class="data-block">
     1. <a href="https://www.facebook.com/share/g/1E8bWGWxxB/" target="_blank" style="color: #4ea1f3; text-decoration: underline;">https://www.facebook.com/share/g/1E8bWGWxxB/</a><br>
     2. <a href="https://www.facebook.com/share/g/1JEXSJPmrb/" target="_blank" style="color: #4ea1f3; text-decoration: underline;">https://www.facebook.com/share/g/1JEXSJPmrb/</a><br>
