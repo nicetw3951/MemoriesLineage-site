@@ -440,18 +440,18 @@ DATA_SERVER_2[12] = `<span class="h2-red">遊戲主程式</span><BR>
     有缺少內容可再下載登入器補丁。如有問題可先至疑難雜症查看常見問題解決方式，仍無法解決可聯繫客服協助處理。
   </span>
   <br><br>
+  <span class="h2-red">登入器補丁 v4 (2026/12/14)</span><BR>
+  <button class="download-btn" onclick="window.open('https://drive.google.com/file/d/14JA1FnDQ2JWWp5m7jdnlLZg60_9OcPDL/view?usp=drive_link','_blank')">載點1 (Google Drive)</button>
+  <br><br>
+  <span class="data-block">
+    解壓縮後放入新版天堂目錄裡，點兩下執行檔案，等待自動吃檔完成，執行 launcher.exe 登入。
+  </span>
+  <br><br>
   <span class="h2-red">切換舊版懷舊天堂補丁 v2</span><BR>
   <button class="download-btn" onclick="window.open('https://drive.google.com/file/d/1SEqLIowgxGAX_IGuHEkeAqxv1NQNQWyj/view?usp=drive_link','_blank')">載點1 (Google Drive)</button>
   <br><br>
   <span class="data-block">
     解壓縮後放入新版天堂目錄裡，點兩下執行檔案，等待自動吃檔完成，執行 login.exe 登入。
-  </span>
-  <br><br>
-  <span class="h2-red">登入器補丁 v3</span><BR>
-  <button class="download-btn" onclick="window.open('https://drive.google.com/file/d/1ZQ4mwvQEwz-KU60C6y07h3RYP60MLBdP/view?usp=drive_link','_blank')">載點1 (Google Drive)</button>
-  <br><br>
-  <span class="data-block">
-    解壓縮後放入新版天堂目錄裡，點兩下執行檔案，等待自動吃檔完成，執行 launcher.exe 登入。
   </span>`;
 
 // 13: 贊助相關
