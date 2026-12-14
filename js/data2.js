@@ -26,6 +26,11 @@ DATA_SERVER_2[0] = `
     <strong>各職業 LV90 獎勵</strong>｜各職業最先達到 LV90 的 5 名玩家，每人可獲得 <strong>500 元寶(直接發放在背包內)</strong>。
   </span><br>
   <br>
+    <span class="h2-blue">★★ 2026/12/14 更新內容 ★★</span><br>
+  <span class="data-block">修正綠色變身卡：葉小釵人物造型</span><br>
+    <span class="data-block">修正陸米爾製作王族技能名稱顯示錯誤</span><br>
+    <span class="data-block">修正LHZ輔助程式異常，請玩家至下載專區更新登入器補丁v5</span><br>
+  <br>
   <span class="h2-blue">★★ 2026/12/13 更新內容 ★★</span><br>
   <span class="data-block">開放FB推廣可獲取推廣禮盒，詳細可至推廣相關查看</span><br>
   <br>
@@ -431,7 +436,7 @@ DATA_SERVER_2[9] = `<span class="h2-red">永久藥水</span><br>
 
 // 12: 下載專區
 DATA_SERVER_2[12] = `<span class="h2-red">遊戲主程式</span><BR>
-  <button class="download-btn" onclick="window.open('https://drive.google.com/file/d/1WQnPN2iuCGRzVilwW5L38MEIU3CMPalN/view?usp=drive_link','_blank')">載點1 (Google Drive)</button>
+  <button class="download-btn" onclick="window.open('https://drive.google.com/file/d/1PStyJvOPst3AHgAcsaOnh16t0unOsK_B/view?usp=drive_link','_blank')">載點1 (Google Drive)</button>
   <button class="download-btn" onclick="window.open('https://drive.google.com/file/d/13z16bL3VRltiY0c3cVUSkmrj8rjUe8ie/view?usp=drive_link','_blank')">載點2 (Google Drive)</button>
   <button class="download-btn" onclick="window.open('https://u.pcloud.link/publink/show?code=XZJ1WDJZrNkd4tIMXGyh87vzhrIRUjLeHnjy','_blank')">載點3 (備用)</button>
   <br><br>
