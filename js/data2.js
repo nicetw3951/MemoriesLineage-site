@@ -437,8 +437,7 @@ DATA_SERVER_2[9] = `<span class="h2-red">永久藥水</span><br>
 // 12: 下載專區
 DATA_SERVER_2[12] = `<span class="h2-red">遊戲主程式</span><BR>
   <button class="download-btn" onclick="window.open('https://drive.google.com/file/d/1PStyJvOPst3AHgAcsaOnh16t0unOsK_B/view?usp=drive_link','_blank')">載點1 (Google Drive)</button>
-  <button class="download-btn" onclick="window.open('https://drive.google.com/file/d/13z16bL3VRltiY0c3cVUSkmrj8rjUe8ie/view?usp=drive_link','_blank')">載點2 (Google Drive)</button>
-  <button class="download-btn" onclick="window.open('https://u.pcloud.link/publink/show?code=XZJ1WDJZrNkd4tIMXGyh87vzhrIRUjLeHnjy','_blank')">載點3 (備用)</button>
+  <button class="download-btn" onclick="window.open('https://drive.google.com/file/d/1dAQywmWriqxatcolJ4vWcuEHMT7wHgwZ/view?usp=drive_link','_blank')">載點2 (Google Drive)</button>
   <br><br>
   <span class="data-block">
     下載後解壓縮，解壓縮密碼：<strong style="color:red;">1234</strong>，執行 launcher.exe 更新完成即可登入<br>
