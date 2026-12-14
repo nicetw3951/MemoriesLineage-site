@@ -437,7 +437,7 @@ DATA_SERVER_2[12] = `<span class="h2-red">遊戲主程式</span><BR>
   <br><br>
   <span class="data-block">
     下載後解壓縮，解壓縮密碼：<strong style="color:red;">1234</strong>，執行 launcher.exe 更新完成即可登入<br>
-    如有問題可先至疑難雜症查看常見問題解決方式，仍無法解決可聯繫客服協助處理。
+    有缺少內容可再下載登入器補丁。如有問題可先至疑難雜症查看常見問題解決方式，仍無法解決可聯繫客服協助處理。
   </span>
   <br><br>
   <span class="h2-red">切換舊版懷舊天堂補丁 v2</span><BR>
