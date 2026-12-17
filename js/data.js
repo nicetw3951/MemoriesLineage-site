@@ -1467,7 +1467,7 @@ const DATA_SERVER_1 = [
   </span>
   <br><br>
   <span class="h2-red">切換新版懷舊天堂補丁</span><BR>
-  <button class="download-btn" onclick="window.open('https://drive.google.com/file/d/1XD6RZ12_rabUU4nGDPhEBxsB2HFCOGEn/view?usp=drive_link','_blank')">載點1 (Google Drive)</button>
+  <button class="download-btn" onclick="window.open('https://drive.google.com/file/d/1Bxp49cP8AZQNTN_zWnWV7-q2NW4HFa68/view?usp=drive_link','_blank')">載點1 (Google Drive)</button>
   <br><br>
   <span class="data-block">
     解壓縮後放入舊版天堂目錄裡，點兩下執行檔案，等待自動吃檔完成，執行 launcher.exe 登入。
