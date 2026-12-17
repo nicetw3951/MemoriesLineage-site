@@ -436,7 +436,7 @@ DATA_SERVER_2[9] = `<span class="h2-red">永久藥水</span><br>
 
 // 12: 下載專區
 DATA_SERVER_2[12] = `<span class="h2-red">遊戲主程式</span><BR>
-  <button class="download-btn" onclick="window.open('https://drive.google.com/file/d/1PStyJvOPst3AHgAcsaOnh16t0unOsK_B/view?usp=drive_link','_blank')">載點1 (Google Drive)</button>
+  <button class="download-btn" onclick="window.open('https://drive.google.com/file/d/1Tg5y-j_uhMqINrvND64S8KJ1F4BpkBZL/view?usp=drive_link','_blank')">載點1 (Google Drive)</button>
   <button class="download-btn" onclick="window.open('https://drive.google.com/file/d/1dAQywmWriqxatcolJ4vWcuEHMT7wHgwZ/view?usp=drive_link','_blank')">載點2 (Google Drive)</button>
   <br><br>
   <span class="data-block">
