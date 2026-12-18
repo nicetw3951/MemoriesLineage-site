@@ -44,6 +44,10 @@ const DATA_SERVER_1 = [
   擊殺數量與新手歡樂谷共用數量，由傳送師傳送，請小心選擇傳送地點<BR>
   周年慶活動期間，恢復惡棍地痞出沒，每天早晚3、6、9、12點，每波50隻隨機地圖出沒，請注意廣播<BR>
   </span><BR>
+      <span class="h2-blue">★★ 2026/12/18 更新內容 ★★</span><br>
+	  <span class="data-block">新增個人商店貨幣(天幣)拍賣場，會酌收上架費，方便各位玩家交易<BR>
+	  </span><BR>	
+
     <span class="h2-blue">★★ 2026/12/17 更新內容 ★★</span><br>
 	  <span class="data-block">學院戰場調整冰毛圍籬與魔法相消術命中機率最高70%，冰凍時間減半<BR>
 	  </span><BR>	

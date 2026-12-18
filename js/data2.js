@@ -100,7 +100,7 @@ DATA_SERVER_2[2] = `<details style="cursor: pointer;">
   <span class="data-block">擊殺怪物獲取歷練值，提升自身修仙階級，獲取額外能力提升<BR>
   每次死亡減少1000點歷練值，達金仙階段後，每次死亡額外減少0.1%歷練值</span><BR>
   <span class="h2-red">強化寵物<br>
-  <span class="data-block">提升血量與傷害，寵物等級最高70等，開放食用進化果實，進化後機體大提升</span><BR>
+  <span class="data-block">提升血量與傷害，寵物等級最高80等，開放食用進化果實，進化後機體大提升</span><BR>
   <span class="h2-red">物品查詢系統<br>
   <span class="data-block">在/who頁面裡，可以查詢物品掉落資料</span><BR>
   <span class="h2-red">戰鬥力探測器<br>
