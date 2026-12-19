@@ -26,6 +26,11 @@ DATA_SERVER_2[0] = `
     <strong>各職業 LV90 獎勵</strong>｜各職業最先達到 LV90 的 5 名玩家，每人可獲得 <strong>500 元寶(直接發放在背包內)</strong>。
   </span><br>
   <br>
+      <span class="h2-blue">★★ 2026/12/19 更新內容 ★★</span><br>
+  <span class="data-block">新增贊助方案，詳細可至贊助相關查看<br>
+  修正登入器更換角色會無法呼叫出來的問題</span><BR>
+  <br>
+
     <span class="h2-blue">★★ 2026/12/14 更新內容 ★★</span><br>
   <span class="data-block">修正綠色變身卡：葉小釵人物造型</span><br>
     <span class="data-block">修正陸米爾製作王族技能名稱顯示錯誤</span><br>
@@ -466,14 +471,22 @@ DATA_SERVER_2[13] = `<button class="download-btn" onclick="openDisclaimer()">※
   請玩家確認是出自於個人意願贊助伺服器，贊助後無法退費。</span><BR><br>
   <span class="h2-blue">LINE管理員：@774twnfm<BR>
   或按右下 Donate 按鈕掃描 QR 碼</span><BR><BR>
-  <span class="h2-purple">新服一個月內贊助方案如下(只有這兩項)：<BR>
-   1.新手基礎禮包100元。 2.每月寶箱100元(限制一個LINE帳號，每月只能購買一次)</span><BR>
+  <span class="h2-purple">贊助方案選擇如下：<BR>
+  1.元寶比值1:50。 2.每周寶箱50元。 3.每月寶箱100元。 4.新手基礎禮包100元。 5.新手高階禮包1000元。 6.萬能藥販售</span><BR>
   <BR><span class="h2-green">新手基礎禮包100元 (內容物皆可轉移)：</span><BR>
   <span class="data-block">+7新手商店武器製作圖紙(自選)、經驗娃娃LV4、VIP4、海音戰場徽章(第四階段)、傲慢的祝福水晶LV4、<BR>
   白娃娃30箱、白變身卡30箱、天幣500萬、1000元寶</span><BR>
+  <BR><span class="h2-green">新手高階禮包1000元 (內容物皆可轉移)：</span><BR>
+  <span class="data-block">+8新手商店武器製作圖紙(自選)、經驗娃娃LV10、VIP9、精墓戰場徽章(滿階)、傲慢的祝福水晶LV9、<BR>
+  名譽貨幣(永久)、巧克力蛋糕(永久)、白娃娃300箱、白變身卡300箱、天幣1億、1萬元寶</span><BR>
+  <BR><span class="h2-green">50元贊助方案-每周寶箱 (每個角色身上只能有一個，無法領取第二個，不可轉移)：</span><BR>
+  <span class="data-block">寶箱可以開啟7次，每次開啟需等待20小時，才可再次開啟<BR>
+  單次開啟獲得500元寶、100萬天幣，總共3500元寶、700萬天幣</span><BR>
   <BR><span class="h2-green">100元贊助方案-每月寶箱 (每個角色身上只能有一個，無法領取第二個，不可轉移)：</span><BR>
   <span class="data-block">寶箱可以開啟30次，每次開啟需等待20小時，才可再次開啟<BR>
-  單次開啟獲得400元寶、100萬天幣，總共12000元寶、3000萬天幣</span><BR>`;
+  單次開啟獲得400元寶、100萬天幣，總共12000元寶、3000萬天幣</span><BR>
+  <BR><span class="h2-green">萬能藥販售 (能力最高35點，不限制使用瓶數，可轉移)：</span><BR>
+  <span class="data-block">單筆購買一瓶每瓶5元，十瓶以上每瓶4元，體質、精神隨時可使用，其餘能力須1轉後使用</span><BR>`;
 
 // 14: 推廣相關
 DATA_SERVER_2[14] = `
