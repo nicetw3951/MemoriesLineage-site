@@ -26,6 +26,9 @@ DATA_SERVER_2[0] = `
     <strong>各職業 LV90 獎勵</strong>｜各職業最先達到 LV90 的 5 名玩家，每人可獲得 <strong>500 元寶(直接發放在背包內)</strong>。
   </span><br>
   <br>
+        <span class="h2-blue">★★ 2026/12/20 更新內容 ★★</span><br>
+  <span class="data-block">修正隨身傳送書無法傳送問題</span><BR>
+  <br>
       <span class="h2-blue">★★ 2026/12/19 更新內容 ★★</span><br>
   <span class="data-block">新增贊助方案，詳細可至贊助相關查看<br>
   修正登入器更換角色會無法呼叫出來的問題</span><BR>
