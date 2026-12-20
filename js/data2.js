@@ -497,7 +497,7 @@ DATA_SERVER_2[14] = `
   <span class="h2-red">《 推廣禮包 》</span><br>
   <span class="data-block">
     完成以下步驟，可領取推廣禮盒。<br>
-    請點擊此連結：<a href="https://www.facebook.com/share/p/1BaWBuzd19/" target="_blank" style="color: #4ea1f3; font-weight: bold; text-decoration: underline;">https://www.facebook.com/share/p/1BaWBuzd19/</a>，並在任意5個公開FB私服社團分享。<br>
+    請點擊此連結：<a href="https://www.facebook.com/share/p/1BaWBuzd19/" target="_blank" style="color: #4ea1f3; font-weight: bold; text-decoration: underline;">https://www.facebook.com/share/p/1BaWBuzd19/</a>，並在任意5個公開FB私服社團分享，並寫上日期與角色ID。。<br>
     回報LINE客服：@774twnfm，必須有兩項（缺一不可）：<br>
     1. 你分享到的社團文章截圖。<br>
     2. 你在社團裡的文章連結網址。<br>
