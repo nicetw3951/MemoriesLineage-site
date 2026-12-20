@@ -23,13 +23,9 @@ DATA_SERVER_2[0] = `
   <span class="h2-red">《 新服衝等活動進行中 》</span><br>
   <span class="data-block">
     <span style="text-decoration: line-through;"><strong>全服 LV99 獎勵</strong>｜全服最先達到 LV99 的 10 名玩家，每人可獲得 <strong>1,000 元寶(直接發放在背包內)</strong>。</span><br>
-    <strong>王族職業 LV90 獎勵</strong>｜各職業最先達到 LV90 的 5 名玩家，每人可獲得 <strong>500 元寶(直接發放在背包內)</strong>。<br>
-    <strong>騎士職業 LV90 獎勵</strong>｜各職業最先達到 LV90 的 5 名玩家，每人可獲得 <strong>500 元寶(直接發放在背包內)</strong>。<br>
-    <span style="text-decoration: line-through;"><strong>妖精職業 LV90 獎勵</strong>｜各職業最先達到 LV90 的 5 名玩家，每人可獲得 <strong>500 元寶(直接發放在背包內)</strong>。</span><br>
-    <span style="text-decoration: line-through;"><strong>法師職業 LV90 獎勵</strong>｜各職業最先達到 LV90 的 5 名玩家，每人可獲得 <strong>500 元寶(直接發放在背包內)</strong>。</span><br>
-    <strong>黑妖職業 LV90 獎勵</strong>｜各職業最先達到 LV90 的 5 名玩家，每人可獲得 <strong>500 元寶(直接發放在背包內)</strong>。<br>
-    <strong>龍騎士職業 LV90 獎勵</strong>｜各職業最先達到 LV90 的 5 名玩家，每人可獲得 <strong>500 元寶(直接發放在背包內)</strong>。<br>
-    <strong>幻術師職業 LV90 獎勵</strong>｜各職業最先達到 LV90 的 5 名玩家，每人可獲得 <strong>500 元寶(直接發放在背包內)</strong>。</span><br>
+    <strong>各職業 LV90 獎勵</strong>｜各職業最先達到 LV90 的 5 名玩家，每人可獲得 <strong>500 元寶(直接發放在背包內)</strong>。<br>
+    <strong>LV90 剩餘名額職業</strong>：王族、騎士、<span style="text-decoration: line-through; opacity: 0.6;">妖精(已滿)</span>、<span style="text-decoration: line-through; opacity: 0.6;">法師(已滿)</span>、黑妖、龍騎士、幻術師
+  </span><br>
   <br>
         <span class="h2-blue">★★ 2026/12/20 更新內容 ★★</span><br>
   <span class="data-block">修正隨身傳送書無法傳送問題</span><BR>
