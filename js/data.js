@@ -34,7 +34,7 @@ const DATA_SERVER_1 = [
   <button class="download-btn" onclick="openClanComeIn()">※AT團申請※</button><BR><BR>
 
   <span class="h2-red">《 歡慶週年活動-已結束 》</span><br>
-  <span class="data-block">週年慶活動持續兩周12/06~12/20，活動期間贊助加倍元寶1:100<BR>
+  <span class="data-block" style="text-decoration: line-through;">週年慶活動持續兩周12/06~12/20，活動期間贊助加倍元寶1:100<BR>
   12/20重啟後將回收歡樂谷卷軸與週年印記<BR>
   新增新手歡樂谷、歡樂谷兩個地圖，強度有所差別，獲取物品也不同<BR>
   新手歡樂谷打怪獲取新手週年印記，歡樂谷打怪獲取週年印記，可與對應的NPC兌換物品<BR>
