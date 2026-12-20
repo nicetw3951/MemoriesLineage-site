@@ -33,17 +33,10 @@ const DATA_SERVER_1 = [
   <button class="download-btn" onclick="open10clockevent()">※每日十點無限大賽※</button>
   <button class="download-btn" onclick="openClanComeIn()">※AT團申請※</button><BR><BR>
 
-  <span class="h2-red">《 歡慶週年活動 》</span><br>
-  <span class="data-block">週年慶活動持續兩周12/06~12/20，活動期間贊助加倍元寶1:100<BR>
-  12/20重啟後將回收歡樂谷卷軸與週年印記<BR>
-  新增新手歡樂谷、歡樂谷兩個地圖，強度有所差別，獲取物品也不同<BR>
-  新手歡樂谷打怪獲取新手週年印記，歡樂谷打怪獲取週年印記，可與對應的NPC兌換物品<BR>
-  歡樂谷卷軸可於元寶/懷舊幣商人購買，攜帶卷軸在歡樂谷擊殺怪物會轉成週年印記，等同額外獲取一倍印記<BR>
-  新手活動的道具，部分有綁定的設定，請務必注意<BR>
-  歡樂谷每日擊殺500隻，每擊殺200隻出現BOSS(主動)，新手歡樂谷沒有BOSS<BR>
-  擊殺數量與新手歡樂谷共用數量，由傳送師傳送，請小心選擇傳送地點<BR>
-  周年慶活動期間，恢復惡棍地痞出沒，每天早晚3、6、9、12點，每波50隻隨機地圖出沒，請注意廣播<BR>
-  </span><BR>
+        <span class="h2-blue">★★ 2026/12/20 更新內容 ★★</span><br>
+	  <span class="data-block">週年活動已結束，感謝各位參與<BR>
+	  </span><BR>	
+
       <span class="h2-blue">★★ 2026/12/18 更新內容 ★★</span><br>
 	  <span class="data-block">新增個人商店貨幣(天幣)拍賣場，會酌收上架費，方便各位玩家交易<BR>
 	  </span><BR>	
