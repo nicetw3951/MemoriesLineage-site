@@ -30,10 +30,7 @@ DATA_SERVER_2[0] = `
           <span class="h2-blue">★★ 2026/12/21 更新內容 ★★</span><br>
   <span class="data-block">開放測試道具-高寵系統，道具期限為1天，主人與高寵都要購買才可啟用，高寵啟用時會消耗掛機時數<BR>
   主城新增掉寶公佈欄<BR>
-  優化交易檢查為各自背包上限<BR>
-
-  </span><BR>
-
+  優化交易檢查為各自背包上限</span><BR>
   <br>
         <span class="h2-blue">★★ 2026/12/20 更新內容 ★★</span><br>
   <span class="data-block">修正隨身傳送書無法傳送問題</span><BR>
