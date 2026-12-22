@@ -13,7 +13,7 @@ DATA_SERVER_2[0] = `
   <span class="h2-red">《 公告 》點擊查看</span><br>
   <button class="download-btn" onclick="openBountySheriffDesc()">※江湖懸賞活動※</button>
   <button class="download-btn" onclick="openBossSkillDesc()">※BOSS多重施法說明※</button>
-  <button class="download-btn" disabled style="text-decoration: line-through; opacity: 0.55; cursor: not-allowed;">※周六八點奇岩攻城戰(未開放)※</button>
+  <button class="download-btn" disabled style="text-decoration: line-through; opacity: 0.55; cursor: not-allowed;">※周六八點奇岩攻城戰※</button>
   <button class="download-btn" disabled style="text-decoration: line-through; opacity: 0.55; cursor: not-allowed;">※每日九點大逃殺※</button>
   <button class="download-btn" disabled style="text-decoration: line-through; opacity: 0.55; cursor: not-allowed;">※每日九點二十分學院戰場※</button>
   <button class="download-btn" onclick="open9clock40event()">※每日九點三十分寶藏地宮※</button>
@@ -132,15 +132,15 @@ DATA_SERVER_2[2] = `<details style="cursor: pointer;">
   <span class="h2-red">轉生能力點</span><br>
   <span class="data-block">轉生後可獲得3點，選擇提升能力值</span><BR>
   <span class="h2-red">休息系統<br>
-  <span class="data-block">角色待在安全區域，可累積經驗祝福</span><BR>
+  <span class="data-block">角色待在安全區域或離線，可累積大量殷海薩經驗祝福</span><BR>
   <span class="h2-red">狩獵任務</span><br>
   <span class="data-block">每日重置，完成任務獎勵：元寶*50、懷舊代幣*50、金幣15萬</span><BR>
   <span class="h2-red">無限大戰</span><br>
   <span class="data-block">每日晚間10點，從傳送師進入，參與打怪搶寶活動</span><BR>
-  <span class="h2-red"><del style="opacity: 0.7;">攻城活動(未開放)</del></span><br>
-  <span class="data-block"><del style="opacity: 0.7;">開放奇岩城攻城戰，每週六20:00-21:00，攻城開始會有BOSS入侵，攻城結束城堡所屬血盟的在線人員，系統會自動發放獎勵(未開放)</del></span><BR>
-  <span class="h2-red">小瑪莉機台</span><br>
-  <span class="data-block">兌換代幣遊玩，獲勝可得彩票兌換商品。</span><BR>
+  <span class="h2-red"><del style="opacity: 0.7;">攻城活動</del></span><br>
+  <span class="data-block"><del style="opacity: 0.7;">開放奇岩城攻城戰，每週六20:00-21:00，攻城開始會有BOSS入侵，攻城結束城堡所屬血盟的在線人員，系統會自動發放獎勵</del></span><BR>
+  <span class="h2-red"><del style="opacity: 0.7;">小瑪莉機台</del></span><br>
+  <span class="data-block"><del style="opacity: 0.7;">兌換代幣遊玩，獲勝可得彩票兌換商品。</del></span><BR>
   <span class="h2-red">拍賣場系統</span><br>
   <span class="data-block">可將物品上架拍賣場，有元寶與金幣拍賣場</span><BR>
   <span class="h2-red">藏寶地宮</span><br>
@@ -153,14 +153,14 @@ DATA_SERVER_2[2] = `<details style="cursor: pointer;">
   <span class="data-block">每過1安定值，額外提升數值。</span><BR>
   <span class="h2-red">道具技能卡</span><br>
   <span class="data-block">多種技能，提高遊戲樂趣</span><BR>
-  <span class="h2-red">道館挑戰(天幣館/元寶館)</span><br>
-  <span class="data-block">可多人挑戰，每場10位BOSS，天幣館開場後需等三十分鐘才能下一場，元寶館無等待時間</span><BR>
+  <span class="h2-red"><del style="opacity: 0.7;">道館挑戰(天幣館/元寶館)</del></span><br>
+  <span class="data-block"><del style="opacity: 0.7;">可多人挑戰，每場10位BOSS，天幣館開場後需等三十分鐘才能下一場，元寶館無等待時間</del></span><BR>
   <span class="h2-red">裝備祝福系統</span><br>
   <span class="data-block">可將裝備祝福，額外提升能力。</span><BR>
   <span class="h2-red">符石系統</span><br>
   <span class="data-block">符石以龍之血液補充能量，裝備即可提升能力。</span><BR>
-  <span class="h2-red"><del style="opacity: 0.7;">賽狗系統(未開放)</del></span><br>
-  <span class="data-block"><del style="opacity: 0.7;">下注不只賭金翻倍，還可獲取紅利，紅利可購買商品。(未開放)</del></span><BR>
+  <span class="h2-red"><del style="opacity: 0.7;">賽狗系統</del></span><br>
+  <span class="data-block"><del style="opacity: 0.7;">下注不只賭金翻倍，還可獲取紅利，紅利可購買商品。</del></span><BR>
   `;
 
 // 3: 職業介紹
@@ -287,24 +287,38 @@ DATA_SERVER_2[5] = `<br><span class="h2-red">BOSS召喚塔</span><br>
   <span class="data-block">獲取BOSS怨念，可前往召喚BOSS，召喚的BOSS掉寶率提升50%</span><br>
   <br><span class="h2-red">武防擴孔區</span><br>
   <span class="data-block">獲取擴孔道具，可插入BOSS卡或技能卡</span><br>
-  <br><span class="h2-red">德古拉/十字軍密道(單屬性材料區)</span><br>
-  <span class="data-block">擊殺低階BOSS機率打開傳送門</span><br>
-  <br><span class="h2-red">寶藏地宮</span><br>
+  <br><span class="h2-red"><del style="opacity: 0.7;">德古拉/十字軍密道(單屬性材料區)</del></span><br>
+  <span class="data-block"><del style="opacity: 0.7;">擊殺低階BOSS機率打開傳送門</del></span><br>
+  <br><span class="h2-red">藏寶地宮</span><br>
   <span class="data-block">每日21:40-22:00主城出現傳送陣，限量一百隻藏寶怪前往獵殺</span><br>
-  <br><span class="h2-red">賞金地宮</span><br>
-  <span class="data-block">懷舊幣或元寶購買鑰匙，輕鬆殺怪獲取金幣，可隨時進出地圖，限時1小時</span><br>
-  <br><span class="h2-red"><del style="opacity: 0.7;">墓穴墳場(未開放)</del></span><br>
-  <span class="data-block"><del style="opacity: 0.7;">由傳送師進入，限定擊殺1000隻後將會傳出無法再進入，可蒐集紋樣相關材料(未開放)</del></span><br>
-  <br><span class="h2-red"><del style="opacity: 0.7;">屍魂塔單人副本(10間副本房，超過人數需等待)(未開放)</del></span><br>
-  <span class="data-block"><del style="opacity: 0.7;">每周結算排名可領取獎賞，可賺取屍魂幣與地圖內商人購買物品(未開放)</del></span><br>
-  <br><span class="h2-red"><del style="opacity: 0.7;">單人BOSS挑戰(5間房間，超過人數需等待)(未開放)</del></span><br>
-  <span class="data-block"><del style="opacity: 0.7;">每周結算排名可領取獎賞，可賺取極限幣與入場NPC購買物品(未開放)</del></span><br>
-  <br><span class="h2-red">學院戰場</span><br>
-  <span class="data-block">每日21:15投票決定活動模式，21:20-21:40由傳送師進入，賺取學院積分與學院幣，可與學院管理員購買物品</span><br>
-  <br><span class="h2-red">大逃殺活動地圖</span><br>
-  <span class="data-block">每日21:00於傳送師或大逃殺報名NPC進場，賺取生存活動券，可與NPC兌換物品，區分兩種模式：<BR>
+  <br><span class="h2-red"><del style="opacity: 0.7;">賞金地宮</del></span><br>
+  <span class="data-block"><del style="opacity: 0.7;">懷舊幣或元寶購買鑰匙，輕鬆殺怪獲取金幣，可隨時進出地圖，限時1小時</del></span><br>
+  <br><span class="h2-red"><del style="opacity: 0.7;">墓穴墳場</del></span><br>
+  <span class="data-block"><del style="opacity: 0.7;">由傳送師進入，限定擊殺1000隻後將會傳出無法再進入，可蒐集紋樣相關材料</del></span><br>
+  <br><span class="h2-red"><del style="opacity: 0.7;">屍魂塔單人副本(10間副本房，超過人數需等待)</del></span><br>
+  <span class="data-block"><del style="opacity: 0.7;">每周結算排名可領取獎賞，可賺取屍魂幣與地圖內商人購買物品</del></span><br>
+  <br><span class="h2-red"><del style="opacity: 0.7;">單人BOSS挑戰(5間房間，超過人數需等待)</del></span><br>
+  <span class="data-block"><del style="opacity: 0.7;">每周結算排名可領取獎賞，可賺取極限幣與入場NPC購買物品</del></span><br>
+  <br><span class="h2-red"><del style="opacity: 0.7;">學院戰場</del></span><br>
+  <span class="data-block"><del style="opacity: 0.7;">每日21:15投票決定活動模式，21:20-21:40由傳送師進入，賺取學院積分與學院幣，可與學院管理員購買物品</del></span><br>
+  <br><span class="h2-red"><del style="opacity: 0.7;">大逃殺活動地圖</del></span><br>
+  <span class="data-block"><del style="opacity: 0.7;">每日21:00於傳送師或大逃殺報名NPC進場，賺取生存活動券，可與NPC兌換物品，區分兩種模式：<BR>
   1.分組廝殺模式：玩家隨機分隊廝殺<br>
-  2.BOSS生存模式：躲過BOSS的追殺，存活到最後</span><br>`;
+  2.BOSS生存模式：躲過BOSS的追殺，存活到最後</del></span><br>`;
+
+// 6: 武器介紹
+DATA_SERVER_2[6] = `<span class="h2-red">遺忘之島-古代的武器</span><br>
+  <span class="data-block">兌換NPC主城可見。</span><BR>
+  <br><span class="h2-red">暗黑武器</span><br>
+  <span class="data-block">兌換NPC主城可見。</span><BR>
+  <BR><span class="h2-red">底比斯武器</span><br>
+  <span class="data-block">兌換NPC主城可見。</span><BR>
+  <br><span class="h2-red">特殊武器</span><br>
+  <span class="data-block">攻擊附帶魔法的武器，兌換NPC主城可見。</span><BR>
+  <br><span class="h2-red"><del style="opacity: 0.7;">倖存者武器</del></span><br>
+  <span class="data-block"><del style="opacity: 0.7;">攻擊附帶強力魔法，於大逃殺活動獲取積分後與商人購買。</del></span><BR>
+  <br><span class="h2-red"><del style="opacity: 0.7;">戰神武器</del></span><br>
+  <span class="data-block"><del style="opacity: 0.7;">武器傷害大幅提升，攻擊附帶強力魔法，傷害來源主屬性，兌換NPC主城可見。</del></span><BR>`;
 
 // 7: 防具介紹
 DATA_SERVER_2[7] = `<span class="h2-red">遺忘之島-古代的防具</span><br>
@@ -317,37 +331,37 @@ DATA_SERVER_2[7] = `<span class="h2-red">遺忘之島-古代的防具</span><br>
   <span class="data-block">元寶或代幣可購買。</span><BR>
   <br><span class="h2-red">臂甲</span><br>
   <span class="data-block">元寶或代幣可購買。</span><BR>
-  <br><span class="h2-red">單屬性頭、手、鞋、斗</span><br>
-  <span class="data-block">狩獵低階BOSS可開啟傳送門，或透過元寶購買傳送捲，蒐集材料製作。</span><BR>
-  <br><span class="h2-red">雙屬性頭、手、鞋、斗</span><br>
-  <span class="data-block">+8單屬性裝備，並狩獵BOSS德古拉、白騎士獲取雙屬性製作秘笈即可製作。</span><BR>
-  <br><span class="h2-red">脛甲</span><br>
-  <span class="data-block">破軍脛甲：防禦-3，魔法命中+5，PVP傷害+5，每強化+1，PVP傷害+1<BR>
+  <br><span class="h2-red"><del style="opacity: 0.7;">單屬性頭、手、鞋、斗</del></span><br>
+  <span class="data-block"><del style="opacity: 0.7;">狩獵低階BOSS可開啟傳送門，或透過元寶購買傳送捲，蒐集材料製作。</del></span><BR>
+  <br><span class="h2-red"><del style="opacity: 0.7;">雙屬性頭、手、鞋、斗</del></span><br>
+  <span class="data-block"><del style="opacity: 0.7;">+8單屬性裝備，並狩獵BOSS德古拉、白騎士獲取雙屬性製作秘笈即可製作。</del></span><BR>
+  <br><span class="h2-red"><del style="opacity: 0.7;">脛甲</del></span><br>
+  <span class="data-block"><del style="opacity: 0.7;">破軍脛甲：防禦-3，魔法命中+5，PVP傷害+5，每強化+1，PVP傷害+1<BR>
   禦守脛甲：防禦-3，魔法命中+5，PVP物理減免+5，每強化+1，PVP物理減免+1<BR>
   獵紋α、β、γ屬性，對應單、雙、三屬性附加，屬性分類如下<BR>
   數值+60~300：血量、魔量。數值+2~10：魔法減免。數值+1~5：物理減免、藥水回復量、回血量、回魔量。<BR>
-  數值+1~+3：傷害(近、遠都有效)、命中(近、遠都有效)、力、敏、智、魔攻、防禦、抗魔。</span><BR>
+  數值+1~+3：傷害(近、遠都有效)、命中(近、遠都有效)、力、敏、智、魔攻、防禦、抗魔。</del></span><BR>
   
-  <br><span class="h2-red"><del style="opacity: 0.7;">光圈符文圖案介紹(未開放)</del></span><br>
-  <span class="data-block"><del style="opacity: 0.7;">基礎光圈符文-透過小瑪莉NPC使用彩票兌換(未開放)。</del></span><BR>
+  <br><span class="h2-red"><del style="opacity: 0.7;">光圈符文圖案介紹</del></span><br>
+  <span class="data-block"><del style="opacity: 0.7;">基礎光圈符文-透過小瑪莉NPC使用彩票兌換。</del></span><BR>
   <div class="rune-table-container">
     <table>
       <tr>
-        <td><img src="Image/C1.jpg" alt="光圈符文(輪)" width="110" style="opacity: 0.65;"><br><span class="data-block"><del style="opacity: 0.7;">光圈符文(輪)(未開放)</del></span></td>
-        <td><img src="Image/C2.jpg" alt="光圈符文(焰)" width="110" style="opacity: 0.65;"><br><span class="data-block"><del style="opacity: 0.7;">光圈符文(焰)(未開放)</del></span></td>
-        <td><img src="Image/C3.jpg" alt="光圈符文(霜)" width="110" style="opacity: 0.65;"><br><span class="data-block"><del style="opacity: 0.7;">光圈符文(霜)(未開放)</del></span></td>
-        <td><img src="Image/C4.jpg" alt="光圈符文(曜)" width="110" style="opacity: 0.65;"><br><span class="data-block"><del style="opacity: 0.7;">光圈符文(曜)(未開放)</del></span></td>
-        <td><img src="Image/C5.jpg" alt="光圈符文(幻)" width="110" style="opacity: 0.65;"><br><span class="data-block"><del style="opacity: 0.7;">光圈符文(幻)(未開放)</del></span></td>
+        <td><img src="Image/C1.jpg" alt="光圈符文(輪)" width="110" style="opacity: 0.65;"><br><span class="data-block"><del style="opacity: 0.7;">光圈符文(輪)</del></span></td>
+        <td><img src="Image/C2.jpg" alt="光圈符文(焰)" width="110" style="opacity: 0.65;"><br><span class="data-block"><del style="opacity: 0.7;">光圈符文(焰)</del></span></td>
+        <td><img src="Image/C3.jpg" alt="光圈符文(霜)" width="110" style="opacity: 0.65;"><br><span class="data-block"><del style="opacity: 0.7;">光圈符文(霜)</del></span></td>
+        <td><img src="Image/C4.jpg" alt="光圈符文(曜)" width="110" style="opacity: 0.65;"><br><span class="data-block"><del style="opacity: 0.7;">光圈符文(曜)</del></span></td>
+        <td><img src="Image/C5.jpg" alt="光圈符文(幻)" width="110" style="opacity: 0.65;"><br><span class="data-block"><del style="opacity: 0.7;">光圈符文(幻)</del></span></td>
       </tr>
     </table>
   </div>
   <BR>
-  <span class="data-block"><del style="opacity: 0.7;">附魔光圈符文(未開放)</del></span><BR>
+  <span class="data-block"><del style="opacity: 0.7;">附魔光圈符文</del></span><BR>
   <div class="rune-table-container">
     <table>
       <tr>
-        <td><img src="Image/C6.jpg" alt="光圈符文(惡)" width="110" style="opacity: 0.65;"><br><span class="data-block"><del style="opacity: 0.7;">光圈符文(惡)(未開放)</del></span></td>
-        <td><img src="Image/C7.jpg" alt="光圈符文(雨)" width="110" style="opacity: 0.65;"><br><span class="data-block"><del style="opacity: 0.7;">光圈符文(雨)(未開放)</del></span></td>
+        <td><img src="Image/C6.jpg" alt="光圈符文(惡)" width="110" style="opacity: 0.65;"><br><span class="data-block"><del style="opacity: 0.7;">光圈符文(惡)</del></span></td>
+        <td><img src="Image/C7.jpg" alt="光圈符文(雨)" width="110" style="opacity: 0.65;"><br><span class="data-block"><del style="opacity: 0.7;">光圈符文(雨)</del></span></td>
       </tr>
     </table>
   </div>`;
@@ -367,26 +381,26 @@ DATA_SERVER_2[9] = `<span class="h2-red">永久藥水</span><br>
   <span class="data-block">聖誕節活動裝備道具，現於元寶商人處可購買</span><br>
   <br><span class="h2-red">中階BOSS證明</span><br>
   <span class="data-block">中階BOSS狩獵獲取製作，可再與高階BOSS材料升級</span><br>
-  <br><span class="h2-red">倖存者徽章</span><br>
-  <span class="data-block">大逃殺活動獲取積分，用積分與商人購買</span><br>
+  <br><span class="h2-red"><del style="opacity: 0.7;">倖存者徽章</del></span><br>
+  <span class="data-block"><del style="opacity: 0.7;">大逃殺活動獲取積分，用積分與商人購買</del></span><br>
   <br><span class="h2-red">萬能藥製作</span><br>
   <span class="data-block">夢幻之島蒐集純白萬能藥可以製作</span><br>
-  <br><span class="h2-red">紋樣系統</span><br>
-  <span class="data-block">紋樣系統道具可在消耗品商人處購買，可於功能性製作NPC製作相關丹藥</span><br>
+  <br><span class="h2-red"><del style="opacity: 0.7;">紋樣系統</del></span><br>
+  <span class="data-block"><del style="opacity: 0.7;">紋樣系統道具可在消耗品商人處購買，可於功能性製作NPC製作相關丹藥</del></span><br>
   <br><span class="h2-red">商店交易貨幣</span><br>
   <span class="data-block">開設商店專用交易貨幣1:1000金幣，可以更好的交易高單價商品</span><br>
-  <br><span class="h2-red"><del style="opacity: 0.7;">武器附魔石(LV1-LV10)(未開放)</del></span><br>
-  <span class="h2-blue"><del style="opacity: 0.7;">※噬血※(近戰武器恢復生命為2倍，法杖除外，遠距武器機率減半)(未開放)</del></span><br>
-  <span class="data-block"><del style="opacity: 0.7;">(50+Lv*5)%機率攻擊隨機恢復1~(20+Lv*3)點生命值，附魔成功率為10%，失敗保持原樣(未開放)</del><br></span>
-  <span class="h2-blue"><del style="opacity: 0.7;">※噬靈※(未開放)</del></span><br>
-  <span class="data-block"><del style="opacity: 0.7;">(15+Lv)%機率攻擊奪取(LV*3)點魔力值，附魔成功率為10%，失敗保持原樣(未開放)</del><br>
-  <br><span class="h2-red"><del style="opacity: 0.7;">裝備附魔石(LV1-LV5)(未開放)</del></span><br>
-  <span class="h2-blue"><del style="opacity: 0.7;">※盔甲減傷附魔卷軸※(未開放)</del></span><br>
-  <span class="data-block"><del style="opacity: 0.7;">受到物理傷害(Lv*5)%機率降低(LV*5)%物理傷害，附魔成功率為10%，失敗保持原樣(未開放)</del><br></span>
-  <span class="h2-blue"><del style="opacity: 0.7;">※靴子閃避附魔卷軸※(未開放)</del></span><br>
-  <span class="data-block"><del style="opacity: 0.7;">受到物理傷害(Lv*2)%機率迴避傷害，附魔成功率為10%，失敗保持原樣(未開放)</del><br></span>
-  <span class="h2-blue"><del style="opacity: 0.7;">※斗篷魔減附魔卷軸※(未開放)</del></span><br>
-  <span class="data-block"><del style="opacity: 0.7;">受到魔法傷害(Lv*5)%機率降低(LV*5)%魔法傷害，附魔成功率為10%，失敗保持原樣(未開放)</del><br></span>
+  <br><span class="h2-red"><del style="opacity: 0.7;">武器附魔石(LV1-LV10)</del></span><br>
+  <span class="h2-blue"><del style="opacity: 0.7;">※噬血※(近戰武器恢復生命為2倍，法杖除外，遠距武器機率減半)</del></span><br>
+  <span class="data-block"><del style="opacity: 0.7;">(50+Lv*5)%機率攻擊隨機恢復1~(20+Lv*3)點生命值，附魔成功率為10%，失敗保持原樣</del><br></span>
+  <span class="h2-blue"><del style="opacity: 0.7;">※噬靈※</del></span><br>
+  <span class="data-block"><del style="opacity: 0.7;">(15+Lv)%機率攻擊奪取(LV*3)點魔力值，附魔成功率為10%，失敗保持原樣</del><br>
+  <br><span class="h2-red"><del style="opacity: 0.7;">裝備附魔石(LV1-LV5)</del></span><br>
+  <span class="h2-blue"><del style="opacity: 0.7;">※盔甲減傷附魔卷軸※</del></span><br>
+  <span class="data-block"><del style="opacity: 0.7;">受到物理傷害(Lv*5)%機率降低(LV*5)%物理傷害，附魔成功率為10%，失敗保持原樣</del><br></span>
+  <span class="h2-blue"><del style="opacity: 0.7;">※靴子閃避附魔卷軸※</del></span><br>
+  <span class="data-block"><del style="opacity: 0.7;">受到物理傷害(Lv*2)%機率迴避傷害，附魔成功率為10%，失敗保持原樣</del><br></span>
+  <span class="h2-blue"><del style="opacity: 0.7;">※斗篷魔減附魔卷軸※</del></span><br>
+  <span class="data-block"><del style="opacity: 0.7;">受到魔法傷害(Lv*5)%機率降低(LV*5)%魔法傷害，附魔成功率為10%，失敗保持原樣</del><br></span>
 
   <br><span class="h2-red">四屬性武器卷軸</span><br>
   <span class="h2-blue">※火屬性※</span><br>
@@ -448,8 +462,8 @@ DATA_SERVER_2[9] = `<span class="h2-red">永久藥水</span><br>
   <span class="h2-blue">※頂階技能卡※</span><br>
   <span class="data-block">[三]重矢、[反]擊屏障、[屠]宰者、[流]星雨、烈焰之[魂]、生命的[祝]福、[破]壞盔甲<BR>
   [究]極光裂術、[精]準射擊、[聖]結界、[全]部治癒術</span><br>
-  <span class="h2-blue">※九字真言技能卡(2%機率)※</span><br>
-  <span class="data-block">[臨]屠宰者、[兵]三重矢、[鬥]烈焰之魂、[者]究極光裂術、[皆]流星雨、[陣]聖結界、[列]破壞盔甲、[前]精準射擊、[行]反擊屏障</span><br>
+  <span class="h2-blue"><del style="opacity: 0.7;">※九字真言技能卡(2%機率)※</del></span><br>
+  <span class="data-block"><del style="opacity: 0.7;">[臨]屠宰者、[兵]三重矢、[鬥]烈焰之魂、[者]究極光裂術、[皆]流星雨、[陣]聖結界、[列]破壞盔甲、[前]精準射擊、[行]反擊屏障</del></span><br>
   `;
 
 // 12: 下載專區
