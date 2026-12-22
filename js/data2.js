@@ -31,8 +31,6 @@ DATA_SERVER_2[0] = `
   <span class="data-block">副職業學習卷軸、隨身傳送書調整可以轉移<BR>
   修正批量製作娃娃文字顯示錯誤問題<BR>
   </span><BR>
-
-  <br>
           <span class="h2-blue">★★ 2026/12/21 更新內容 ★★</span><br>
   <span class="data-block">開放測試道具-高寵系統，道具期限為1天，主人與高寵都要購買才可啟用，高寵啟用時會消耗掛機時數<BR>
   主城新增掉寶公佈欄<BR>
