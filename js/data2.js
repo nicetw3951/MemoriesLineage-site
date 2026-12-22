@@ -27,9 +27,7 @@ DATA_SERVER_2[0] = `
     <strong>LV90 剩餘名額職業</strong>：王族、騎士、<span style="text-decoration: line-through; opacity: 0.6;">妖精(已滿)</span>、<span style="text-decoration: line-through; opacity: 0.6;">法師(已滿)</span>、黑妖、龍騎士、幻術師
   </span><br>
   <br>
-  <span class="h2-blue">★★ 2026/12/22 更新內容 ★★</span><br>
-  <span class="data-block">副職業學習卷軸、隨身傳送書調整可以轉移</span><BR>
-  <br>
+
           <span class="h2-blue">★★ 2026/12/21 更新內容 ★★</span><br>
   <span class="data-block">開放測試道具-高寵系統，道具期限為1天，主人與高寵都要購買才可啟用，高寵啟用時會消耗掛機時數<BR>
   主城新增掉寶公佈欄<BR>
