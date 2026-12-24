@@ -26,7 +26,19 @@ DATA_SERVER_2[0] = `
     <strong>各職業 LV90 獎勵</strong>｜各職業最先達到 LV90 的 5 名玩家，每人可獲得 <strong>500 元寶(直接發放在背包內)</strong>。<br>
     <strong>LV90 剩餘名額職業</strong>：王族、騎士、<span style="text-decoration: line-through; opacity: 0.6;">妖精(已滿)</span>、<span style="text-decoration: line-through; opacity: 0.6;">法師(已滿)</span>、黑妖、龍騎士、幻術師
   </span><br>
+  <span class="h2-red">《 聖誕活動進行中 》</span><br>
+  <span class="data-block">活動期間12/24到01/17，於01/18重啟後回收聖誕襪與聖誕金幣<BR>
+  傳送師新地圖邪惡聖誕村，每日可擊殺200隻邪惡聖誕老人<BR>
+  擊殺可獲取聖誕金幣，於主城聖誕商店鋪購買物品<BR>
+  地圖內每死亡100隻邪惡聖誕老人，會召喚出巨大聖誕麋鹿<BR>
+  可使用隊伍穿雲箭召喚隊友前往擊殺<BR>
+  購買元寶商人的紅色聖誕襪，攜帶擊殺邪惡聖誕老人<BR>
+  會自動轉換成聖誕金幣</span><br>
   <br>
+  <span class="h2-blue">★★ 2026/12/24 更新內容 ★★</span><br>
+  <span class="data-block">聖誕活動開跑，詳細說明請看上方<BR>
+  <BR>
+  </span><BR>
     <span class="h2-blue">★★ 2026/12/23 更新內容 ★★</span><br>
   <span class="data-block">修正紫色變身卡-宮本武藏異常問題<BR>
   新增LHZ輔助程式可使用 技能/MT=目標名 來對目標施放法術，指令可在定時頁面看說明<BR>
