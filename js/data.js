@@ -1091,7 +1091,8 @@ const DATA_SERVER_1 = [
   // 3: 職業介紹
   `<span style="color:red; font-size:1.3rem; font-weight:bold;">◎王族簡介◎</span><br>
   <span class="data-block">基礎生命上限：3500<BR>
-  <span style="color:#CC0088">※可創立血盟攻城宣戰，升級血盟可強化盟友能力</span><br>
+  <span style="color:#CC0088">※血盟人數上限100人、有盟徽人數達標可獲取經驗與金幣加成</span><br>
+  <span style="color:#CC0088">※升級血盟可強化盟友能力</span><br>
   <span style="color:#CC0088">※王族傷害提升20%</span><BR>
   <BR><span style="color:red; font-size:1.2rem; font-weight:bold;">◎王族天賦◎</span><br>
   <span style="color:#28a745; font-weight:bold;">【金剛護體】</span><br>

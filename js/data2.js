@@ -182,6 +182,7 @@ DATA_SERVER_2[2] = `<details style="cursor: pointer;">
 // 3: 職業介紹
 DATA_SERVER_2[3] = `<span style="color:red; font-size:1.3rem; font-weight:bold;">◎王族簡介◎</span><br>
   <span class="data-block">基礎生命上限：3500<BR>
+  <span style="color:#CC0088">※血盟人數上限50人、有盟徽人數達標可獲取經驗與金幣加成</span><br>
   <span style="color:#CC0088">※可升級血盟可強化盟友能力</span><br>
   <span style="color:#CC0088">※一轉後：王族組隊經驗加成25%</span><BR>
   <span style="color:#CC0088">※衝擊士氣，僅王族職業額外12%機率造成120%傷害</span><BR>
