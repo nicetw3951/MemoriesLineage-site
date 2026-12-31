@@ -35,6 +35,11 @@ DATA_SERVER_2[0] = `
   購買元寶商人的紅色聖誕襪，攜帶擊殺邪惡聖誕老人<BR>
   會自動轉換成聖誕金幣</span><br>
   <br>
+  <span class="h2-blue">★★ 2026/12/31 更新內容 ★★</span><br>
+  <span class="data-block">修正技能CD時間的準確性，部分技能CD微調同步於客戶端轉圈時鐘<BR>
+  元寶商人與懷舊幣商人新增賞金地宮鑰匙，每日可進入一次限時1小時，怪物弱小擊殺可獲取金幣<BR>
+  變身卡與娃娃合成成功率與保底次數敘述錯誤修正<BR>
+  </span><BR>
   <span class="h2-blue">★★ 2026/12/24 更新內容 ★★</span><br>
   <span class="data-block">聖誕活動開跑，詳細說明請看上方<BR>
   </span><BR>
@@ -307,8 +312,8 @@ DATA_SERVER_2[5] = `<br><span class="h2-red">BOSS召喚塔</span><br>
   <span class="data-block"><del style="opacity: 0.7;">擊殺低階BOSS機率打開傳送門</del></span><br>
   <br><span class="h2-red">藏寶地宮</span><br>
   <span class="data-block">每日21:40-22:00主城出現傳送陣，限量一百隻藏寶怪前往獵殺</span><br>
-  <br><span class="h2-red"><del style="opacity: 0.7;">賞金地宮</del></span><br>
-  <span class="data-block"><del style="opacity: 0.7;">懷舊幣或元寶購買鑰匙，輕鬆殺怪獲取金幣，可隨時進出地圖，限時1小時</del></span><br>
+  <br><span class="h2-red">賞金地宮</span><br>
+  <span class="data-block">懷舊幣或元寶購買鑰匙，輕鬆殺怪獲取金幣，可隨時進出地圖，限時1小時</span><br>
   <br><span class="h2-red"><del style="opacity: 0.7;">墓穴墳場</del></span><br>
   <span class="data-block"><del style="opacity: 0.7;">由傳送師進入，限定擊殺1000隻後將會傳出無法再進入，可蒐集紋樣相關材料</del></span><br>
   <br><span class="h2-red"><del style="opacity: 0.7;">屍魂塔單人副本(10間副本房，超過人數需等待)</del></span><br>
