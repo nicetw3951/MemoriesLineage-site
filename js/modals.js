@@ -65,13 +65,43 @@ function openClanComeInS2() {
 function openCastleWar() {
   openCustomModal(`
     <div class="modal-article">
-      <h2 style="color:red; text-align:center;">※※ 奇岩攻城戰(每週六重啟收回城堡) ※※</h2>
-      <p>1. 每周六晚間8點-9點為攻城戰時間，需擁有盟徽的血盟盟主，在無變身狀態，才可以對城堡宣戰。</p>
-      <p>2. 破壞守護者之塔，塔底會有王冠(按右鍵挑選重疊物件)，盟主無變身且空手狀態攻擊王冠即可佔領城堡。</p>
-      <p>3. 攻城期間可互相不斷佔領城堡，直至攻城時間結束，由最後佔領城堡的血盟攻下城堡。</p>
-      <p>4. 攻下城堡的血盟線上成員，自動發放攻城獎勵(懷舊幣500、天幣300萬)，並獲得城堡附加能力。</p>
-      <p>5. 攻城剛開始會有大量BOSS駐守城堡內，若未擊殺攻城結束後會自行離去。</p>
-      <div style="text-align:center; margin-top:20px;">
+      <h2 style="color: #b30000; text-align: center; border-bottom: 2px solid #b30000; padding-bottom: 12px; margin: 0 0 20px 0;">🏰『奇岩攻城戰』活動指南 🏰</h2>
+
+      <h3>【一、 攻城規則與佔領方式】</h3>
+      <ul style="padding-left: 20px;">
+        <li><b>攻城時間</b>：每週六 <span style="color:#b30000; font-weight:bold;">20:00 ～ 21:00</span>（每週六重啟收回城堡）。</li>
+        <li><b>宣戰條件</b>：需擁有盟徽的血盟盟主，在<b>無變身狀態</b>下才可對城堡宣戰。</li>
+        <li><b>佔領方式</b>：破壞守護者之塔後，塔底會出現王冠（按右鍵挑選重疊物件），由盟主於<b>無變身且空手狀態</b>攻擊王冠即可佔領城堡。</li>
+        <li><b>最終勝負</b>：攻城期間各血盟可互相不斷佔領，直至攻城時間結束，由<b>最後佔領城堡</b>的血盟正式攻下城堡。</li>
+        <li><b>駐守首領</b>：攻城剛開始會有大量 BOSS 駐守城堡內，若未擊殺將於攻城結束後自行離去。</li>
+      </ul>
+
+      <h3>【二、 城堡附加能力】</h3>
+      <div class="modal-obj-box">
+        <p style="margin-top: 0;"><b>👑 攻下城堡的血盟全體成員可獲得以下常駐能力加成：</b></p>
+        <div class="modal-tag-grid">
+          <span class="modal-tag-badge">HP +200</span>
+          <span class="modal-tag-badge">MP +100</span>
+          <span class="modal-tag-badge">近/遠攻命 +1</span>
+          <span class="modal-tag-badge">魔攻 +1</span>
+          <span class="modal-tag-badge">防禦 -1</span>
+          <span class="modal-tag-badge">減傷 +2</span>
+          <span class="modal-tag-badge">抗魔 +5</span>
+          <span class="modal-tag-badge">四屬性 +5</span>
+          <span class="modal-tag-badge">全能力 +1</span>
+          <span class="modal-tag-badge">負重 +5</span>
+        </div>
+      </div>
+
+      <h3>【三、 城堡稅收機制】</h3>
+      <ul style="padding-left: 20px;">
+        <li><b>稅率調整</b>：城主可自由設定 <span style="color:#b30000; font-weight:bold;">1% ～ 5%</span> 稅率，對全伺服器玩家打怪掉落的金幣進行徵收。</li>
+        <li><b>稅金上限</b>：城堡稅庫最高可累積至 <span style="color:#b30000; font-weight:bold;">100 億金幣</span>，達到上限後將暫停徵收。</li>
+        <li><b>提領規則</b>：提領稅金以<b>【金條（一億金幣）】</b>為最小單位，稅庫累積不足 1 億時無法領取。</li>
+        <li><b>攻城限制</b>：攻城戰進行期間將暫停稅金徵收，且無法提領稅庫金幣。</li>
+      </ul>
+
+      <div style="text-align: center; margin-top: 25px;">
         <button class="download-btn" onclick="closeCustomModal()">關閉視窗</button>
       </div>
     </div>
@@ -153,66 +183,84 @@ function openSurvivalEvent() {
   openCustomModal(`
     <div class="modal-article">
       <h2>※※ 九點大逃殺活動指南 ※※</h2>
+      <p style="text-align: center;">21:00 進場打寶 → 21:05 自動傳送開戰 → 最晚 21:15 結算<br>
+        每場只進行一種戰鬥模式，請留意開場公告。</p>
 
-      <!-- 階段一 -->
       <div class="modal-section">
         <div class="modal-sec-title">
           <span>【第一階段】秘境狩獵與打寶區</span>
-          <span class="modal-tag modal-tag-blue">開戰前 5 分鐘準備</span>
+          <span class="modal-tag modal-tag-blue">21:00～21:05</span>
         </div>
         <ul style="padding-left: 20px;">
-          <li>每晚活動開啟時，全服廣播後可透過<strong>傳送師</strong>或<strong>活動 NPC</strong> 傳送進場。</li>
-          <li><strong>隱藏寶藏 BOSS</strong>：打寶區內全體擊殺<strong>每滿 100 隻怪物</strong>，立即召喚隱藏寶藏王降臨，擊倒可掉落豐富稀有道具！</li>
-          <li>準備時間倒數結束後，全員將自動傳送至第二階段大逃殺戰場。</li>
+          <li>活動廣播後，透過<strong>傳送師</strong>或<strong>活動 NPC</strong> 進入打寶區。</li>
+          <li>全體玩家合計<strong>每擊殺 100 隻怪物</strong>，就會召喚一隻隱藏寶藏王，有機會掉落稀有道具。</li>
+          <li>請留在打寶區等候。<strong>21:05 關閉報名</strong>，區內玩家將自動傳送至戰場。</li>
         </ul>
       </div>
 
-      <!-- 階段二：分隊廝殺 -->
       <div class="modal-section pvp">
         <div class="modal-sec-title">
           <span>【第二階段模式 A】紅藍分隊廝殺戰</span>
-          <span class="modal-tag modal-tag-red">陣營血戰</span>
+          <span class="modal-tag modal-tag-red">團隊共享擊殺分</span>
         </div>
         <ul style="padding-left: 20px;">
-          <li><strong>隨機陣營</strong>：全員隨機分配為【紅隊】與【藍隊】，敵對顯示紫名，同隊可見血條。</li>
-          <li><strong>神之詛咒（天罰平衡）</strong>：每分鐘統計雙方人數，<strong>人數較多佔優勢的一方</strong>全員將受到神之詛咒（隨機賦予負面狀態並強制隨機瞬移）！</li>
-          <li><strong>連殺與榮譽</strong>：戰場即時公告擊殺王頭銜與擊殺人數（同隊及同 IP 互刷不計分）。</li>
-          <li><strong>勝負結算機制</strong>：
-            <ul style="padding-left: 18px; list-style-type: circle; margin-top: 4px;">
-              <li><strong>勝方</strong>：獲得勝場大獎 + 團隊擊殺積分（最高上限 30 分）。</li>
-              <li><strong>敗方</strong>：獲得保底 3 分 + <strong>團隊擊殺分 2 倍加碼</strong>（最高上限 30 分）。</li>
-              <li><strong>激烈平局</strong>：雙方同歸於盡或戰況激烈平手，全員發放「英勇奮戰大獎（大獎之一半）」。</li>
-            </ul>
-          </li>
+          <li>隨機分成紅、藍兩隊。敵方顯示紫名，隊友可見血條。戰場會公告雙方存活人數及擊殺王。</li>
+          <li><strong>神之詛咒</strong>每分鐘比較雙方存活人數。人數較多的一隊，所有存活隊員都會受到隨機負面效果並強制瞬移。人數相同則不觸發。</li>
+        </ul>
+        <p><strong>如何判定勝負？</strong></p>
+        <ul style="padding-left: 20px;">
+          <li><strong>戰鬥中</strong>，一隊全滅，另一隊立即獲勝。雙方同時全滅則按激烈平手計分。</li>
+          <li><strong>時間到</strong>，若雙方還有人存活，所有場次都適用 15% 規則。存活率按各隊開戰時的人數計算。</li>
+          <li>雙方存活人數不同，且人數較少的一隊存活率<strong>低於 15%</strong>，則人數較多的一隊獲勝。</li>
+          <li>雙方存活人數相同，且兩隊存活率都<strong>低於 15%</strong>，判為<strong>激烈平手</strong>，不再比較擊殺數。</li>
+          <li>其餘情況為<strong>一般平手</strong>。例如每隊原有 40 人，時間到剩 20 人對 6 人，6 人剛好是 15%，仍為一般平手。若剩 20 人對 5 人，則 20 人的一隊獲勝。</li>
+        </ul>
+        <p><strong>每人能拿多少積分？</strong><br>
+          以下擊殺數都按<strong>自己隊伍的有效擊殺總數</strong>計算。擊殺隊友或相同 IP 的玩家不計分。平手時兩隊各自計分，獎勵可能不同。</p>
+        <ul style="padding-left: 20px;">
+          <li><strong>勝利</strong>　30 分＋每殺 1 分，最高 <strong>60 分</strong>。</li>
+          <li><strong>戰敗</strong>　3 分＋每殺 2 分，最高 <strong>30 分</strong>。</li>
+          <li><strong>激烈平手／雙方全滅</strong>　3 分＋每殺 2 分，最高 <strong>40 分</strong>。</li>
+          <li><strong>一般平手</strong>　3 分＋每殺 1 分，最高 <strong>10 分</strong>。全隊零擊殺時，每人僅得 3 分。</li>
         </ul>
       </div>
 
-      <!-- 階段二：BOSS 生存 -->
       <div class="modal-section boss">
         <div class="modal-sec-title">
           <span>【第二階段模式 B】終極 BOSS 生存戰</span>
-          <span class="modal-tag modal-tag-gold">極限生存</span>
+          <span class="modal-tag modal-tag-gold">一人存活，全體獲勝</span>
         </div>
         <ul style="padding-left: 20px;">
-          <li><strong>終極王者降臨</strong>：戰場內刷新滅世生存 BOSS，傷害極高，考驗全員走位與生存能力！</li>
-          <li><strong>仇恨疲乏</strong>：BOSS 追擊同一名目標<strong>超過 10 秒</strong>會失去耐心，強制重置仇恨尋找新獵物。</li>
-          <li><strong>空間扭曲突襲（每30秒）</strong>：每半分鐘 BOSS 怒吼扭曲空間，全員隨機施加負面詛咒並強制瞬移。</li>
-          <li><strong>絕望增援挑戰</strong>：開戰 5 分鐘後，若存活人數 ≥ 30 人且存活率高於 50%，將額外召喚第二隻甚至第三隻復仇 BOSS 增援！</li>
-          <li><strong>生存結算</strong>：時間結束時<strong>只要有人存活全體即獲勝</strong>，全員發放大獎；若撐過增援 BOSS 考驗，每存活 1 人全體額外多得 +1 積分（最高加碼 30 分）。全滅則發放 10 積分安慰獎。</li>
+          <li><strong>生存目標</strong>是撐到 21:15。只要還有一人存活，全體合資格隊員就能獲勝，無須擊殺 BOSS。</li>
+          <li><strong>仇恨轉移</strong>在增援前生效。BOSS 連續追擊同一目標約 10 秒後，會重新尋找目標。</li>
+          <li><strong>空間扭曲</strong>在每分鐘的第 30 秒發動。所有存活玩家會受到隨機負面效果並強制瞬移。</li>
+          <li><strong>增援挑戰</strong>從 21:10 起每分鐘檢查。若至少有 30 人存活，且存活率取整數後高於 50%，就會觸發增援。若首隻 BOSS 已被擊倒，還會再召喚第三隻復仇 BOSS！</li>
+        </ul>
+        <p><strong>生存成功</strong></p>
+        <ul style="padding-left: 20px;">
+          <li>每人獲得 <strong>30 分</strong>。若已觸發增援，結算時每存活 1 人，全體再加 1 分，最多加 30 分，每人最高 <strong>60 分</strong>。</li>
+          <li>例如觸發增援後有 8 人撐到最後，存活者與正常陣亡者每人都能拿到 <strong>38 分</strong>。</li>
+        </ul>
+        <p><strong>全軍覆沒｜最後抵抗獎勵</strong></p>
+        <ul style="padding-left: 20px;">
+          <li>全滅時提前結算，每人保底 <strong>10 分</strong>。只有全滅才會發放最後抵抗獎勵。</li>
+          <li>從最後陣亡者往前排名，最多取 10 人。第 1 名加 10 分，第 2 名加 9 分，依序遞減至第 10 名加 1 分。</li>
+          <li>每批以最晚陣亡的時間為準，往前 <strong>500 毫秒內</strong>陣亡的玩家同批隨機排名。若剩餘名額不足，從該批隨機抽出得獎者。</li>
+          <li>已觸發增援時，<strong>額外積分加倍</strong>，保底仍為 10 分。第 1 名合計可得 30 分，第 10 名合計可得 12 分。</li>
         </ul>
       </div>
 
-      <!-- 注意事項 -->
       <div class="modal-section notice">
         <div class="modal-sec-title">
-          <span>【重要規則】生存積分與防逃機制</span>
+          <span>【兩種模式共通】領獎資格與積分用途</span>
         </div>
         <ul style="padding-left: 20px;">
-          <li>活動獲取之<strong>生存積分券</strong>可至村莊「生存積分商店」購買專屬商品。</li>
+          <li><strong>結算時請保持在線。</strong>留在戰場或已在場內正常陣亡的參賽者，都能領取所屬團隊的獎勵。正常陣亡後可以回村等候結算。</li>
+          <li>可持<strong>生存積分券</strong>至村莊的「生存積分商店」購買專屬商品。</li>
         </ul>
         <div class="modal-warn-box">
-          ⚠️ <strong>防逃跑懲處</strong>：必須<strong>戰鬥至最後結算</strong>或<strong>在場內合法戰死</strong>方可領取正常獎勵。<br>
-          若非戰死狀態提前回村、離場或順移脫離，視為逃兵，<strong>取消大獎與擊殺加乘，僅能獲得 3 點保底積分！</strong>
+          ⚠️ <strong>提前離場僅得 3 分。</strong>未在場內戰死就自行回村或傳離戰場，將失去團隊獎勵與額外加分。<br>
+          <strong>結算時離線將無法領獎。</strong>
         </div>
       </div>
 
@@ -297,7 +345,7 @@ function openAcademyBattle() {
           <li>守護塔坐落於戰場中央廣場，初始為中立狀態，可由任一陣營攻打摧毀以奪取佔領權。</li>
           <li><b>防護機制</b>：守護之塔受到遠距傷害<b>減半</b>，並享有單次傷害上限防護；佔領方同陣營成員無法攻擊己方守護塔，對己方守護塔可施放治癒術，單次補血量有上限僅微量補血。</li>
           <li><b>佔領與防禦收益</b>：佔領陣營每 5 秒自動獲得 <span style="color:#b30000; font-weight:bold;">學院總積分 +7 分</span>；在守護塔周圍 8 格範圍內的玩家每 5 秒獲得 <span style="color:#b30000; font-weight:bold;">學院貢獻分 +2 分</span>（設有個人動態累積上限，積極參與擊殺與助攻可持續擴充上限）。</li>
-          <li><b>摧毀與重生</b>：推倒守護塔將進行全場廣播並計入最後一擊者個人「推塔數」，守護塔於 5 秒後將重生成為擊破陣營的所屬塔！</li>
+          <li><b>摧毀與重生</b>：推倒守護塔將進行全場廣播並計入最後一擊者個人「推塔數」，守護塔於 10 秒後將重生成為擊破陣營的所屬塔！</li>
         </ul>
       </div>
 
@@ -328,7 +376,7 @@ function openAcademyBattle() {
           <ul style="padding-left: 18px;">
             <li><span style="color:#0b4f8a; font-weight:bold;">禦守學院神聖 BUFF</span>：承受普攻單次傷害上限不超過自身最大 HP 10%（最低不低於 1,000）；受到普攻時有 15% 機率完全免傷並 100% 反彈該傷害；普攻命中失敗時有 25% 強制修正為命中。</li>
             <li><span style="color:#b30000; font-weight:bold;">破軍學院神聖 BUFF</span>：普攻每下附加 150 點真實傷害（三重矢每箭附加 50 點真實傷害）；命中失敗有 25% 強制修正為命中；攻擊帶有禦守 BUFF 之目標時，有 15% 機率無視其防護打出原始傷害。</li>
-            <li><b>怪物增傷效果(弱勢2倍/3倍)</b>：兩種神聖 BUFF 攻擊小怪皆附加其最大 HP 5% 固定傷害，攻擊小 BOSS 附加最大 HP 2% 固定傷害，攻擊暗黑刀神Jr與據點首領附加最大 HP 0.1% 傷害</li>
+            <li><b>怪物增傷效果(弱勢2倍/3倍)</b>：兩種神聖 BUFF 攻擊小怪皆附加其最大 HP 5% 固定傷害，攻擊小 BOSS 附加最大 HP 2% 固定傷害，攻擊暗黑刀神Jr與據點首領附加最大 HP 0.1% 傷害。</li>
           </ul>
         </li>
         <li><b>逆轉弱勢增益（無需集結自動常駐）</b>：
@@ -341,11 +389,11 @@ function openAcademyBattle() {
 
       <h3>【五、 首領召喚與怪物獵殺積分】</h3>
       <ul style="padding-left: 20px;">
-        <li><b>戰場小怪</b>：擊殺獲得個人貢獻分 +1（處於神聖 BUFF 時學院總積分額外 +2，若享有弱勢一/二階再額外 +1/+2，個人貢獻分額外+1）。全場累計擊殺小怪每達 50 隻將召喚小 BOSS「大大」前來復仇；累計達 1200 隻將於【中央廣場】召喚戰場霸主「暗黑刀神Jr」。</li>
+        <li><b>戰場小怪</b>：擊殺獲得個人貢獻分 +1（處於神聖 BUFF 時學院總積分額外 +2，若享有弱勢一/二階再額外 +1/+2，個人貢獻分額外+1）。全場累計擊殺小怪每達 50 隻將召喚小 BOSS「大大」前來復仇；累計擊殺小怪達動態門檻（依入場人數調整，可於戰場記分板即時查看進度）將於【中央廣場】召喚戰場霸主「暗黑刀神Jr」。</li>
         <li><b>戰場首領</b>：
           <ul style="padding-left: 18px;">
             <li>小 BOSS（大大）：每次發生 PVP 擊殺或累計殺怪時現身。擊殺個人積分 +1、貢獻分 +5、學院總積分 +5（神聖 BUFF 下為 +10）。</li>
-            <li>大 BOSS（暗黑刀神Jr）：全場玩家死亡累計達 50 人（現身於上方平台）或殺怪達 1200 隻（現身於中央廣場）時降臨。擊殺個人積分 +50、貢獻分 +100、學院總積分 +150（神聖 BUFF 下高達 +300），參與攻擊之同陣營助攻隊友貢獻分 +30！</li>
+            <li>大 BOSS（暗黑刀神Jr）：全場玩家死亡累計達 50 人（現身於上方平台）或殺怪達動態門檻（現身於中央廣場）時降臨。擊殺個人積分 +50、貢獻分 +100、學院總積分 +150（神聖 BUFF 下高達 +300），參與攻擊之同陣營助攻隊友貢獻分 +30！</li>
             <li>怪物會掉落破軍/禦守脛甲(α、β、γ)，小怪不會掉落γ，數據可於防具介紹查看，另除小怪外皆有機率掉落道教九秘典籍與法寶，物品掉落享有 10 秒拾取優先權。</li>
           </ul>
         </li>
@@ -361,7 +409,7 @@ function openAcademyBattle() {
         </li>
         <li><b>陣營勝負掠奪與結算分配機制</b>：
           <ul style="padding-left: 18px;">
-            <li><span style="color:#b30000; font-weight:bold;">【勝方掠奪 20% 分紅池】</span>：結算時學院總積分較高之獲勝陣營，將直接<b>掠奪敗方陣營 20% 的總積分分紅池</b>納為己有（敗方僅剩 80% 分紅池)！</li>
+            <li><span style="color:#b30000; font-weight:bold;">【勝方掠奪 20% 分紅池】</span>：結算時學院總積分較高之獲勝陣營，將直接<b>掠奪敗方陣營 20% 的總積分分紅池</b>納為己有（敗方僅剩 80% 分紅池）！</li>
             <li><b>60% 基礎分紅池</b>：由所屬學院所有在線達標學員，依個人<b>「貢獻分比例」</b>公平瓜分。</li>
             <li><b>40% 擊殺分紅池</b>：由所屬學院在線達標學員，依個人<b>「有效擊殺貢獻比（擊殺數 + 0.25 × 助攻數）」</b>進行額外戰鬥分紅。</li>
             <li>結算所得之總積分（個人戰鬥積分 + 學院基礎分紅 + 擊殺助攻分紅）將直接轉入角色之學院位階總分。</li>
@@ -385,11 +433,11 @@ function openAcademyBattle() {
 
       <div class="modal-warn-box" style="margin-top:20px; border-style:solid; border-width:1.5px;">
         <h3 style="color:#b30000; margin-top:0; border-left:none; padding-left:0;">🛡️【重要規章：戰場風紀與防弊監控機制】</h3>
-        <p>戰場全面啟用<b>多維度動態行為監控系統</b>（針對同 IP 異常互殺、短時間連續餵分、多次死亡卻毫無實質作戰與貢獻等破壞競技平衡之行為進行全時段自動分析）：</p>
+        <p>戰場全面啟用<b>多維度動態防洗分監控系統</b>，全時段自動偵測異常互殺、短時間重複餵分及缺乏實質作戰貢獻等破壞競技平衡之行為：</p>
         <ul style="padding-left: 20px;">
-          <li>系統以玩家<b>全方位戰場實質貢獻度</b>為評估依據，若判定對抗行為異常、短時間重複擊殺同一目標或缺乏實質作戰貢獻，將<b>即時自動攔截並中斷計分</b>，該次擊殺不予發放任何積分、貢獻分與戰績。</li>
-          <li>系統配備<b>階梯式警示與嚴懲機制</b>：初期異常（第 1~2 次）將予以系統警報提示；若經警告仍持續違規（第 3~4 次），系統將<b>每次直接扣除個人戰場積分 30 點上繳學院，並通報全場</b>。</li>
-          <li><b>嚴重累犯者（累計達 5 次警告）</b>：系統將<b>強制驅逐出場、列入當場次黑名單禁止再次進場（含組隊跟隨）、沒收全額戰場積分平分給雙方學院、全伺服器公告懲戒，並直接重罰扣除角色本體學院總積分 100 點</b>！請各位勇士遵守公平競技原則，切勿投機取巧。</li>
+          <li><b>異常行為即時攔截</b>：凡經系統判定為異常或洗分對抗，將<b>即時自動阻擋並中斷計分</b>，該次擊殺不予發放任何積分、貢獻分、戰績統計與相關戰場觸發計數，並同步留存系統紀錄備查。</li>
+          <li><b>鼓勵積極作戰</b>：系統以全方位戰場活躍表現作為綜合評估依據，凡正常投入對抗、協助團隊或爭奪戰場目標之玩家皆不受影響。</li>
+          <li><b>維護公平競技</b>：本機制採即時阻擋與後台監控並行，請各位勇士遵守競技規範，切勿投機取巧。</li>
         </ul>
       </div>
 

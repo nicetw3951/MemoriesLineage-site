@@ -37,7 +37,6 @@ DATA_SERVER_2[0] = `
   <br>
   <span class="h2-blue">★★ 2026/12/24 更新內容 ★★</span><br>
   <span class="data-block">聖誕活動開跑，詳細說明請看上方<BR>
-  <BR>
   </span><BR>
     <span class="h2-blue">★★ 2026/12/23 更新內容 ★★</span><br>
   <span class="data-block">修正紫色變身卡-宮本武藏異常問題<BR>
