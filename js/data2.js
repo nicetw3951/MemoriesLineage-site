@@ -24,7 +24,7 @@ DATA_SERVER_2[0] = `
   <span class="data-block">
     <span style="text-decoration: line-through;"><strong>全服 LV99 獎勵</strong>｜全服最先達到 LV99 的 10 名玩家，每人可獲得 <strong>1,000 元寶(直接發放在背包內)</strong>。</span><br>
     <strong>各職業 LV90 獎勵</strong>｜各職業最先達到 LV90 的 5 名玩家，每人可獲得 <strong>500 元寶(直接發放在背包內)</strong>。<br>
-    <strong>LV90 剩餘名額職業</strong>：王族、騎士、<span style="text-decoration: line-through; opacity: 0.6;">妖精(已滿)</span>、<span style="text-decoration: line-through; opacity: 0.6;">法師(已滿)</span>、<span style="text-decoration: line-through; opacity: 0.6;">黑妖(已滿)</span>、<span style="text-decoration: line-through; opacity: 0.6;">龍騎士(已滿)</span>、幻術師
+    <strong>LV90 剩餘名額職業</strong>：王族、騎士、<span style="text-decoration: line-through; opacity: 0.6;">妖精(已滿)</span>、<span style="text-decoration: line-through; opacity: 0.6;">法師(已滿)</span>、<span style="text-decoration: line-through; opacity: 0.6;">黑妖(已滿)</span>、<span style="text-decoration: line-through; opacity: 0.6;">龍騎士(已滿)</span>、幻術師<br>
   </span><br>
   <span class="h2-red">《 聖誕活動進行中 》</span><br>
   <span class="data-block">活動期間12/24到01/17，於01/18重啟後回收聖誕襪與聖誕金幣<BR>
@@ -35,6 +35,10 @@ DATA_SERVER_2[0] = `
   購買元寶商人的紅色聖誕襪，攜帶擊殺邪惡聖誕老人<BR>
   會自動轉換成聖誕金幣</span><br>
   <br>
+  <span class="h2-blue">★★ 2027/01/01 更新內容 ★★</span><br>
+  <span class="data-block">騎士天賦狂暴致命，新增對應使用道具：狂化血誓，開啟時當前血量最高壓制在50%，可至消耗品商人購買<BR>
+  新增綁定道具可儲存至角色專屬倉庫<BR>
+  </span><BR>
   <span class="h2-blue">★★ 2026/12/31 更新內容 ★★</span><br>
   <span class="data-block">修正技能CD時間的準確性，部分技能CD微調同步於客戶端轉圈時鐘<BR>
   元寶商人與懷舊幣商人新增賞金地宮鑰匙，每日可進入一次限時1小時，怪物弱小擊殺可獲取金幣<BR>
