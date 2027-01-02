@@ -95,6 +95,7 @@ function openCastleWar() {
 
       <h3>【三、 城堡稅收機制】</h3>
       <ul style="padding-left: 20px;">
+        <li><b>管理 NPC</b>：查詢稅庫、調整稅率與提領稅金的 NPC 位於<b>城堡內城</b>中。</li>
         <li><b>稅率調整</b>：城主可自由設定 <span style="color:#b30000; font-weight:bold;">1% ～ 5%</span> 稅率，對全伺服器玩家打怪掉落的金幣進行徵收。</li>
         <li><b>稅金上限</b>：城堡稅庫最高可累積至 <span style="color:#b30000; font-weight:bold;">100 億金幣</span>，達到上限後將暫停徵收。</li>
         <li><b>提領規則</b>：提領稅金以<b>【金條（一億金幣）】</b>為最小單位，稅庫累積不足 1 億時無法領取。</li>
