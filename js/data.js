@@ -42,6 +42,9 @@ const DATA_SERVER_1 = [
   新增聖誕節成就，所需物品可至成就NPC查看<BR>
   新增隨身傳送書，整合傳送卷軸與傳送師的傳送點(不包含BOSS區與活動地區)<BR>
   </span><BR>
+    <span class="h2-blue">★★ 2027/01/02 更新內容 ★★</span><br>
+	<span class="data-block">城堡盤據怪物更換較強BOSS，取消原攻城獲勝獎勵道具，改為城主收稅制度，可徵收全服玩家打怪掉落的金幣，詳細可至上方活動訊息查看<BR>
+	</span><BR>	
   <span class="h2-blue">★★ 2027/01/01 更新內容 ★★</span><br>
 	<span class="data-block">修正狂化騎士道具：狂化血誓，可至消耗品商人購買<BR>
   新增綁定道具可儲存至角色專屬倉庫<BR>
